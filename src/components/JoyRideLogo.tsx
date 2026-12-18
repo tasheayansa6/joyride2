@@ -20,7 +20,7 @@ export function JoyRideLogo({
     >
       <span
         className="font-bold leading-none tracking-tight text-[#FF00BF]"
-        style={{ fontFamily: 'RebelSansDisplay, sans-serif', fontSize }}
+        style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize }}
       >
         joy ride
       </span>
@@ -33,13 +33,13 @@ export function JoyRideBusinessLogo() {
     <Link to="/business" aria-label="Joy Ride Business" className="inline-flex items-baseline gap-1.5">
       <span
         className="text-[26px] font-bold leading-none tracking-tight text-[#FF00BF]"
-        style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+        style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
       >
         joy ride
       </span>
       <span
         className="text-[17px] font-normal text-ink"
-        style={{ fontFamily: 'RebelSansText, sans-serif' }}
+        style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
       >
         business
       </span>

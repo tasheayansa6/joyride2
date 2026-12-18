@@ -17,6 +17,12 @@ import Login from './pages/Login'
 import Ride from './pages/Ride'
 import Rider from './pages/Rider'
 import Admin from './pages/Admin'
+import AdminCities from './pages/AdminCities'
+import AdminDrivers from './pages/AdminDrivers'
+import AdminPayments from './pages/AdminPayments'
+import AdminRiders from './pages/AdminRiders'
+import AdminRides from './pages/AdminRides'
+import AdminSafety from './pages/AdminSafety'
 
 export default function App() {
   return (
@@ -39,9 +45,12 @@ export default function App() {
       <Route path="/ride" element={<Ride />} />
       <Route path="/login" element={<Login />} />
       <Route path="/admin" element={<Admin />} />
-      <Route path="/admin/drivers" element={<Admin />} />
-      <Route path="/admin/safety" element={<Admin />} />
-      <Route path="/admin/payments" element={<Admin />} />
+      <Route path="/admin/rides" element={<AdminRides />} />
+      <Route path="/admin/drivers" element={<AdminDrivers />} />
+      <Route path="/admin/riders" element={<AdminRiders />} />
+      <Route path="/admin/safety" element={<AdminSafety />} />
+      <Route path="/admin/payments" element={<AdminPayments />} />
+      <Route path="/admin/cities" element={<AdminCities />} />
       <Route path="/signup" element={<Navigate to="/business/signup" replace />} />
       <Route path="/auth" element={<Navigate to="/login" replace />} />
       <Route path="*" element={<Navigate to="/" replace />} />

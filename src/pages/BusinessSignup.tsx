@@ -46,7 +46,7 @@ export default function BusinessSignup() {
           <Link to="/business" className="inline-flex items-baseline gap-1.5" aria-label="Joy Ride Business">
             <span
               className="text-[28px] font-bold leading-none text-[#FF00BF]"
-              style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+              style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
             >
               joy ride
             </span>
@@ -85,7 +85,7 @@ export default function BusinessSignup() {
         <div className="w-full max-w-[480px]">
           <h1
             className="m-0 text-[28px] font-semibold leading-tight text-ink"
-            style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {t('createBizAccount')}
           </h1>

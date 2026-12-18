@@ -68,7 +68,7 @@ export default function Home() {
               <h1
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(32px, 8vw, 56px)',
                   fontWeight: 600,
                   lineHeight: 1.08,
@@ -95,7 +95,7 @@ export default function Home() {
               <h2
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(28px, 6vw, 42px)',
                   fontWeight: 600,
                   lineHeight: 1.15,

@@ -36,7 +36,7 @@ export default function Driver() {
     <div>
       <Header variant="driver" />
 
-      <div className="bg-[#D8F0DC] px-6 py-3 text-center text-[14px] text-ink">
+      <div className="bg-[#F8E8F5] px-6 py-3 text-center text-[14px] text-ink">
         Built for your goals: Smarter tools, clearer earnings, and recognition.{' '}
         <a href="#earnings" className="underline">
           See what&apos;s new for drivers
@@ -52,7 +52,7 @@ export default function Driver() {
               <h1
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(36px, 5vw, 52px)',
                   fontWeight: 600,
                   lineHeight: 1.1,

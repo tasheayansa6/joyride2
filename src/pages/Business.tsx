@@ -186,7 +186,7 @@ export default function Business() {
               <h1
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(36px, 5vw, 52px)',
                   fontWeight: 600,
                   lineHeight: 1.1,

@@ -19,7 +19,7 @@ export default function Login() {
         <JoyRideLogo size={36} to="/" />
         <h1
           className="mt-6 text-[28px] font-semibold leading-tight text-ink"
-          style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+          style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
           {t('welcomeBack')}
         </h1>

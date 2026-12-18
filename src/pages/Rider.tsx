@@ -97,7 +97,7 @@ export default function Rider() {
               <h1
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(40px, 5.5vw, 56px)',
                   fontWeight: 600,
                   lineHeight: 1.08,
@@ -199,7 +199,7 @@ export default function Rider() {
                 <div className="flex aspect-[16/10] items-center justify-center gap-6 rounded-xl bg-[#1a0a14] px-8">
                   <span
                     className="text-[42px] font-bold leading-none tracking-tight"
-                    style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+                    style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
                   >
                     <span className="text-[#FF00BF]">joy ride</span>
                     <span className="text-white">go</span>
@@ -295,7 +295,7 @@ export default function Rider() {
                 <h2
                   className="m-0 text-ink"
                   style={{
-                    fontFamily: 'RebelSansDisplay, sans-serif',
+                    fontFamily: "'Plus Jakarta Sans', sans-serif",
                     fontSize: 'clamp(32px, 4vw, 48px)',
                     fontWeight: 600,
                     lineHeight: 1.1,

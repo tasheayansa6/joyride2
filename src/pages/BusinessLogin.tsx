@@ -28,7 +28,7 @@ export default function BusinessLogin() {
         <Link to="/business" className="inline-flex items-baseline gap-1.5" aria-label="Joy Ride Business">
           <span
             className="text-[28px] font-bold leading-none text-[#FF00BF]"
-            style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             joy ride
           </span>
@@ -37,7 +37,7 @@ export default function BusinessLogin() {
 
         <h1
           className="mt-7 text-[26px] font-semibold leading-tight text-ink"
-          style={{ fontFamily: 'RebelSansDisplay, sans-serif' }}
+          style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
           {t('adminLogin')}
         </h1>

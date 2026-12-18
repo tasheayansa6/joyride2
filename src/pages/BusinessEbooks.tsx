@@ -47,7 +47,7 @@ export default function BusinessEbooks() {
             <h1
               className="m-0 text-ink"
               style={{
-                fontFamily: 'RebelSansDisplay, sans-serif',
+                fontFamily: "'Plus Jakarta Sans', sans-serif",
                 fontSize: 'clamp(28px, 4vw, 44px)',
                 fontWeight: 600,
                 lineHeight: 1.15,

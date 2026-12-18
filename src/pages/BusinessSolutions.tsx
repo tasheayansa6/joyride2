@@ -125,7 +125,7 @@ export default function BusinessSolutions() {
               <h1
                 className="m-0 text-ink"
                 style={{
-                  fontFamily: 'RebelSansDisplay, sans-serif',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
                   fontSize: 'clamp(32px, 4.5vw, 48px)',
                   fontWeight: 600,
                   lineHeight: 1.12,
