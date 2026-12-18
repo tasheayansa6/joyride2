@@ -1,0 +1,282 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: RebelSansText;
+  src:
+    local('RebelSansText'),
+    url('/fonts/RebelSansText-VF.woff2') format('woff2-variations'),
+    url('https://cdn.lyft.com/static/coreui/RebelSansText-VF.woff2') format('woff2-variations');
+  font-weight: 300 800;
+  font-display: swap;
+  font-feature-settings: 'liga' 0;
+}
+
+@font-face {
+  font-family: RebelSansDisplay;
+  src:
+    local('RebelSansDisplay'),
+    url('/fonts/RebelSansDisplay-VF.woff2') format('woff2-variations'),
+    url('https://cdn.lyft.com/static/coreui/RebelSansDisplay-VF.woff2') format('woff2-variations');
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@theme {
+  --color-pink: #ff00bf;
+  --color-purple: #820076;
+  --color-purple-hover: #6b0061;
+  --color-ink: #1d0c17;
+  --color-muted: #5a4652;
+  --color-soft: #f3f3f1;
+  --color-line: rgba(54, 34, 1, 0.16);
+  --font-display: RebelSansDisplay, sans-serif;
+  --font-body: RebelSansText, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-width: 0;
+    width: 100%;
+    overflow-x: clip;
+    font-family: RebelSansText, sans-serif;
+    color: #1d0c17;
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  #root {
+    width: 100%;
+    min-width: 0;
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    height: 48px;
+    padding: 0 24px;
+    border-radius: 48px;
+    background: #820076;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 21px;
+    border: 0;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .btn:hover {
+    background: #6b0061;
+  }
+
+  .btn-pink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 28px;
+    border-radius: 48px;
+    background: #ff00bf;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .btn-pink:hover {
+    background: #e000a8;
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    padding: 0 18px;
+    border-radius: 40px;
+    border: 1.5px solid #1d0c17;
+    background: #fff;
+    color: #1d0c17;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .btn-outline:hover {
+    background: #f7f7f7;
+  }
+
+  .field {
+    display: block;
+    width: 100%;
+    height: 52px;
+    padding: 0 16px;
+    border: 1.5px solid rgba(54, 34, 1, 0.28);
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #1d0c17;
+    background: #fff;
+  }
+
+  .field:focus {
+    outline: 2px solid #820076;
+    outline-offset: 1px;
+  }
+
+  .field-phone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    height: 52px;
+    padding: 0 16px;
+    border: 1.5px solid rgba(54, 34, 1, 0.28);
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .field-phone:focus-within {
+    outline: 2px solid #820076;
+    outline-offset: 1px;
+  }
+
+  .link-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #1d0c17;
+  }
+
+  .link-row:hover {
+    text-decoration: underline;
+  }
+
+  .h-hero {
+    margin: 0;
+    font-family: RebelSansDisplay, sans-serif;
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 600;
+    line-height: 1.1;
+    color: #1d0c17;
+  }
+
+  .h-section {
+    margin: 0;
+    font-family: RebelSansDisplay, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 34px;
+    color: #1d0c17;
+  }
+
+  @media (min-width: 768px) {
+    .h-section {
+      font-size: 36px;
+      line-height: 42px;
+    }
+  }
+
+  .p-lead {
+    margin: 16px 0 0;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #1d0c17;
+  }
+
+  .module {
+    padding: 48px 16px;
+  }
+
+  @media (min-width: 640px) {
+    .module {
+      padding: 64px 24px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .module {
+      padding: 96px 40px;
+    }
+  }
+
+  .module-inner {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    min-width: 0;
+  }
+
+  .split {
+    display: grid;
+    gap: 40px;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .split {
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+    }
+  }
+
+  .media {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
