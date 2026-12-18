@@ -1,8 +1,8 @@
-import { AdminShell, AdminTable, Kpi } from '../components/AdminShell'
+import { AdminTable, Kpi } from '../components/AdminShell'
 
 export default function Admin() {
   return (
-    <AdminShell title="Dashboard · Addis Ababa live">
+    <>
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Rides today" value="3,482" />
         <Kpi label="GMV (ETB)" value="1.12M" />
@@ -18,6 +18,6 @@ export default function Admin() {
           ['#88418', 'Yonas B.', 'Abel S.', 'Kazanchis → Bole', 'ETB 240', { tone: 'bad', label: 'SOS' }],
         ]}
       />
-    </AdminShell>
+    </>
   )
 }

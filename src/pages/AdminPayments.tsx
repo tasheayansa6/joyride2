@@ -1,8 +1,8 @@
-import { AdminShell, AdminTable, Kpi } from '../components/AdminShell'
+import { AdminTable, Kpi } from '../components/AdminShell'
 
 export default function AdminPayments() {
   return (
-    <AdminShell title="Payments · TeleBirr / CBE">
+    <>
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Pending payouts" value="ETB 240k" />
         <Kpi label="Failed" value="11" />
@@ -17,6 +17,6 @@ export default function AdminPayments() {
           ['Liya Mekonnen', 'ETB 3,400', 'TeleBirr', { tone: 'bad', label: 'Failed' }],
         ]}
       />
-    </AdminShell>
+    </>
   )
 }

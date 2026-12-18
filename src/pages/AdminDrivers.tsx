@@ -1,8 +1,8 @@
-import { AdminShell, AdminTable, Kpi } from '../components/AdminShell'
+import { AdminTable, Kpi } from '../components/AdminShell'
 
 export default function AdminDrivers() {
   return (
-    <AdminShell title="Drivers · KYC queue">
+    <>
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Active drivers" value="1,248" />
         <Kpi label="Online now" value="412" />
@@ -18,6 +18,6 @@ export default function AdminDrivers() {
           ['Dawit Kebede', 'Toyota Corolla · AA-4521', 'Addis Ababa', { tone: 'ok', label: 'Complete' }, 'View'],
         ]}
       />
-    </AdminShell>
+    </>
   )
 }

@@ -1,8 +1,8 @@
-import { AdminShell, AdminTable, Kpi } from '../components/AdminShell'
+import { AdminTable, Kpi } from '../components/AdminShell'
 
 export default function AdminCities() {
   return (
-    <AdminShell title="Cities">
+    <>
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Live cities" value="6" />
         <Kpi label="Wait time (Addis)" value="4 min" />
@@ -21,6 +21,6 @@ export default function AdminCities() {
           ['Jimma', '—', '—', { tone: 'warn', label: 'Coming' }],
         ]}
       />
-    </AdminShell>
+    </>
   )
 }

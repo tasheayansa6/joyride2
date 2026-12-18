@@ -1,8 +1,8 @@
-import { AdminShell, AdminTable, Kpi } from '../components/AdminShell'
+import { AdminTable, Kpi } from '../components/AdminShell'
 
 export default function AdminRides() {
   return (
-    <AdminShell title="Rides">
+    <>
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Active" value="186" />
         <Kpi label="Completed today" value="3,296" />
@@ -18,6 +18,6 @@ export default function AdminRides() {
           ['#88412', 'Priority', 'Kazanchis', 'Bole', 'ETB 310', { tone: 'warn', label: 'Driver late' }],
         ]}
       />
-    </AdminShell>
+    </>
   )
 }
