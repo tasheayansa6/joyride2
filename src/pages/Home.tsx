@@ -19,20 +19,48 @@ const membership = [
   'Double your impact when you contribute to Round Up & Donate',
 ] as const
 
+const testimonials = [
+  {
+    quote:
+      'I request a ride from Piassa to Bole in the app and see the ETB fare before I confirm — commuting finally feels predictable.',
+    name: 'Selam A.',
+    role: 'Daily Commuter · Addis Ababa',
+  },
+  {
+    quote:
+      'Reserving an early airport trip the night before means I’m never scrambling for a taxi at 4 a.m.',
+    name: 'Kidus M.',
+    role: 'Frequent Traveler · Bole',
+  },
+  {
+    quote:
+      'Verified drivers and in-app trip sharing give our team peace of mind when staff travel between offices.',
+    name: 'Meron G.',
+    role: 'Operations Lead · CMC',
+  },
+] as const
+
 export default function Home() {
   const [openRide, setOpenRide] = useState<string | null>('Standard')
   const { t } = useLang()
 
   return (
     <div className="min-w-0 overflow-x-clip">
+      <a href="#main" className="sr-only skip-link">
+        Skip to main content
+      </a>
       <Header variant="home" />
-      <main className="min-w-0">
+      <main id="main" className="min-w-0" tabIndex={-1}>
         {/* HERO — matches lyft.com: image left, copy right */}
         <section id="ride" className="bg-white">
           <div className="mx-auto grid w-full max-w-[1200px] items-center gap-8 px-4 py-10 sm:gap-10 sm:px-6 sm:py-14 md:grid-cols-2 md:gap-14 lg:px-12 lg:py-20">
             <img
               src={img.hero}
-              alt="Rider getting into a car"
+              alt="Rider getting into a car with Joy Ride in Ethiopia"
+              width={1200}
+              height={960}
+              fetchPriority="high"
+              decoding="async"
               className="block h-auto w-full rounded-2xl object-cover"
               style={{ aspectRatio: '5 / 4' }}
             />
@@ -93,6 +121,8 @@ export default function Home() {
             <img
               src={img.drive}
               alt="Driver smiling while driving"
+              loading="lazy"
+              decoding="async"
               className="block h-auto w-full rounded-2xl object-cover"
               style={{ aspectRatio: '5 / 4' }}
             />
@@ -255,17 +285,72 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="download" className="module bg-white">
+        <section id="trust" className="module bg-white" aria-labelledby="trust-heading">
+          <div className="module-inner">
+            <div className="max-w-[640px]">
+              <h2 id="trust-heading" className="h-section">
+                Trusted for everyday journeys
+              </h2>
+              <p className="p-lead">
+                Riders and teams across Addis Ababa choose Joy Ride for clear fares, verified
+                drivers, and reliable pickups.
+              </p>
+            </div>
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+              {testimonials.map((item) => (
+                <article
+                  key={item.name}
+                  className="flex h-full flex-col justify-between gap-4 rounded-2xl border border-line bg-soft p-6"
+                >
+                  <p className="m-0 text-[15px] leading-6 text-ink">&ldquo;{item.quote}&rdquo;</p>
+                  <div>
+                    <p className="m-0 text-[15px] font-semibold text-ink">{item.name}</p>
+                    <p className="m-0 mt-1 text-[13px] text-muted">{item.role}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <ul className="mt-10 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                'Verified drivers',
+                'Live trip tracking',
+                'Transparent ETB fares',
+                'Licensed in Ethiopia',
+              ].map((label) => (
+                <li
+                  key={label}
+                  className="rounded-xl border border-line bg-white px-4 py-3 text-[14px] font-semibold text-ink"
+                >
+                  {label}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section id="download" className="module bg-soft">
           <div className="module-inner text-center">
             <h2 className="h-section">Download the apps and go</h2>
             <div className="mt-10 grid gap-8 sm:grid-cols-2">
-              <div className="rounded-2xl border border-line bg-soft px-6 py-8">
-                <img src={img.qrRider} alt="" className="mx-auto h-40 w-auto object-contain" />
+              <div className="rounded-2xl border border-line bg-white px-6 py-8">
+                <img
+                  src={img.qrRider}
+                  alt="QR code to download the Joy Ride rider app"
+                  loading="lazy"
+                  decoding="async"
+                  className="mx-auto h-40 w-auto object-contain"
+                />
                 <p className="mt-4 text-[17px] font-semibold">Download the rider app</p>
                 <p className="mt-1 text-[14px] text-muted">Scan the QR code to download.</p>
               </div>
-              <div className="rounded-2xl border border-line bg-soft px-6 py-8">
-                <img src={img.qrDriver} alt="" className="mx-auto h-40 w-auto object-contain" />
+              <div className="rounded-2xl border border-line bg-white px-6 py-8">
+                <img
+                  src={img.qrDriver}
+                  alt="QR code to download the Joy Ride driver app"
+                  loading="lazy"
+                  decoding="async"
+                  className="mx-auto h-40 w-auto object-contain"
+                />
                 <p className="mt-4 text-[17px] font-semibold">Download the driver app</p>
                 <p className="mt-1 text-[14px] text-muted">Scan the QR code to download.</p>
               </div>

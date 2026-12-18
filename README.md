@@ -1,18 +1,17 @@
-# Lyft homepage copy
+# Joy Ride (joyride2)
 
-Static copy of https://www.lyft.com/ (DOM + official CSS/fonts/images).
+Lyft-style Joy Ride Ethiopia marketing site — riders, drivers, and business.
 
-## Run
+## Commands
 
 ```bash
-cd ~/joy-ride-lyft
+npm install
 npm run dev
+npm run build
 ```
 
-Open: **http://127.0.0.1:5174/**
+Open [http://127.0.0.1:5175](http://127.0.0.1:5175) (port may vary).
 
-## Notes
+## Landing quality checklist
 
-- This folder is separate from `~/Joy Ride` (original Stitch/Uber-style site on port 5173).
-- Page uses Lyft’s published CSS + assets from their CDN.
-- React recreation remains in `src/` if you want the coded version later (`src/main.tsx`).
+See [LANDING_CHECKLIST.md](./LANDING_CHECKLIST.md) — the same 12 criteria apply to joyride1 and joyride2.
