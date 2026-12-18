@@ -1,86 +1,83 @@
+import { Link } from 'react-router-dom'
 import { JoyRideLogo } from './JoyRideLogo'
 
 const footer = {
-  Driver: [
-    'Become a Driver',
-    'New Driver Guide',
-    'Earnings',
-    'Cities',
-    'Help',
-    'Safety',
-    'Application Requirements',
-    'Vehicle Rental',
-    'Bonus',
-    'Joy Rewards',
-    'Insurance',
-    'Fleet Partners',
-    'Driver Blog',
-    'Beta Program',
-  ],
   Rider: [
-    'Sign up to ride',
-    'Joy Go',
-    'Cities',
-    'Help',
-    'Safety',
-    'Business Profile',
-    'Rewards',
-    'Events',
-    'Airports',
-    'Gift Cards',
-    'Donate',
+    { label: 'Sign up to ride', to: '/ride' },
+    { label: 'Ride options', to: '/rider' },
+    { label: 'Airports', to: '/ride' },
+    { label: 'Safety', to: '/rider' },
+    { label: 'Help', to: '/rider' },
   ],
-  'Joy Ride': [
-    'Careers',
-    'Joy Up',
-    'Business',
-    'Healthcare',
-    'Bikes',
-    'Scooters',
-    'Autonomous',
-    'Joy Ads',
-    'Venue Partnerships',
-    'Developers',
-    'Joy Ride Blog',
-    'Press',
-    'Investor Relations',
+  Driver: [
+    { label: 'Become a driver', to: '/driver' },
+    { label: 'Earnings', to: '/driver' },
+    { label: 'Requirements', to: '/driver' },
+    { label: 'Insurance', to: '/driver' },
+    { label: 'Safety', to: '/driver' },
+  ],
+  Business: [
+    { label: 'Joy Ride Business', to: '/business' },
+    { label: 'Solutions', to: '/business/solutions' },
+    { label: 'Get started', to: '/business/signup' },
+    { label: 'Contact sales', to: '/business/contact' },
+  ],
+  Company: [
+    { label: 'Cities', to: '/' },
+    { label: 'Careers', to: '/' },
+    { label: 'Press', to: '/' },
+    { label: 'Terms', to: '/' },
+    { label: 'Privacy', to: '/' },
   ],
 } as const
+
+const cities = ['Addis Ababa', 'Adama', 'Hawassa', 'Bahir Dar', 'Mekelle', 'Dire Dawa']
 
 export function Footer() {
   return (
     <footer className="border-t border-line bg-white">
       <div className="module-inner px-4 py-10 sm:px-6 sm:py-14 md:px-10">
-        <div className="mb-8 sm:mb-10">
+        <div className="mb-8 flex flex-col gap-4 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
           <JoyRideLogo size={36} />
+          <p className="m-0 max-w-md text-[14px] leading-6 text-muted">
+            Licensed ride-hailing for riders and drivers across Ethiopia. Two mobile apps. One
+            operations team.
+          </p>
         </div>
-        <div className="grid gap-8 sm:grid-cols-3 sm:gap-10">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 sm:gap-10">
           {Object.entries(footer).map(([title, links]) => (
             <div key={title}>
               <h3 className="m-0 mb-4 text-[17px] font-medium">{title}</h3>
               <ul className="m-0 list-none space-y-3 p-0">
                 {links.map((link) => (
-                  <li key={link}>
-                    <a href="#" className="text-[14px] text-muted hover:text-ink hover:underline">
-                      {link}
-                    </a>
+                  <li key={link.label}>
+                    <Link to={link.to} className="text-[14px] text-muted hover:text-ink hover:underline">
+                      {link.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
             </div>
           ))}
         </div>
+
+        <div className="mt-10">
+          <p className="m-0 mb-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-muted">
+            Cities
+          </p>
+          <p className="m-0 text-[14px] text-muted">{cities.join(' · ')}</p>
+        </div>
+
         <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
           <p className="m-0">© 2026 Joy Ride Ethiopia PLC</p>
           <div className="flex flex-wrap gap-5">
-            <a href="#">Terms</a>
-            <a href="#">Privacy</a>
-            <a href="#">Accessibility Statement</a>
-            <a href="#">Your Privacy Choices</a>
+            <Link to="/">Terms</Link>
+            <Link to="/">Privacy</Link>
+            <Link to="/rider">Safety</Link>
           </div>
         </div>
         <p className="mt-3 text-[12px] text-muted">
-          Licensed ride-hailing service · Addis Ababa &amp; major cities across Ethiopia
+          Emergency: call 112 · Rider app and Driver app are separate products
         </p>
       </div>
     </footer>

@@ -329,30 +329,52 @@ export default function Home() {
         </section>
 
         <section id="download" className="module bg-soft">
-          <div className="module-inner text-center">
-            <h2 className="h-section">Download the apps and go</h2>
+          <div className="module-inner">
+            <div className="max-w-[640px] text-left sm:text-center sm:mx-auto">
+              <h2 className="h-section">Two apps. One Joy Ride.</h2>
+              <p className="p-lead sm:mx-auto">
+                Passengers request rides. Drivers go online and earn. Download the app that matches
+                your role — they are separate products, like Bolt and Bolt Driver.
+              </p>
+            </div>
             <div className="mt-10 grid gap-8 sm:grid-cols-2">
-              <div className="rounded-2xl border border-line bg-white px-6 py-8">
+              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
+                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
+                  Passenger
+                </p>
                 <img
                   src={img.qrRider}
                   alt="QR code to download the Joy Ride rider app"
                   loading="lazy"
                   decoding="async"
-                  className="mx-auto h-40 w-auto object-contain"
+                  className="mx-auto mt-4 h-36 w-auto object-contain"
                 />
-                <p className="mt-4 text-[17px] font-semibold">Download the rider app</p>
-                <p className="mt-1 text-[14px] text-muted">Scan the QR code to download.</p>
+                <p className="mt-4 text-[17px] font-semibold">Joy Ride</p>
+                <p className="mt-1 text-[14px] text-muted">Request rides, pay in ETB, stay safe.</p>
+                <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
+                  <Link to="/ride" className="btn">
+                    Get the rider app
+                  </Link>
+                </div>
               </div>
-              <div className="rounded-2xl border border-line bg-white px-6 py-8">
+              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
+                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
+                  Driver
+                </p>
                 <img
                   src={img.qrDriver}
                   alt="QR code to download the Joy Ride driver app"
                   loading="lazy"
                   decoding="async"
-                  className="mx-auto h-40 w-auto object-contain"
+                  className="mx-auto mt-4 h-36 w-auto object-contain"
                 />
-                <p className="mt-4 text-[17px] font-semibold">Download the driver app</p>
-                <p className="mt-1 text-[14px] text-muted">Scan the QR code to download.</p>
+                <p className="mt-4 text-[17px] font-semibold">Joy Ride Driver</p>
+                <p className="mt-1 text-[14px] text-muted">Go online, accept jobs, cash out.</p>
+                <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
+                  <Link to="/driver" className="btn">
+                    Get the driver app
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

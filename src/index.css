@@ -2,21 +2,14 @@
 
 @font-face {
   font-family: RebelSansText;
-  src:
-    local('RebelSansText'),
-    url('/fonts/RebelSansText-VF.woff2') format('woff2-variations'),
-    url('https://cdn.lyft.com/static/coreui/RebelSansText-VF.woff2') format('woff2-variations');
+  src: local('Plus Jakarta Sans'), local('Inter');
   font-weight: 300 800;
   font-display: swap;
-  font-feature-settings: 'liga' 0;
 }
 
 @font-face {
   font-family: RebelSansDisplay;
-  src:
-    local('RebelSansDisplay'),
-    url('/fonts/RebelSansDisplay-VF.woff2') format('woff2-variations'),
-    url('https://cdn.lyft.com/static/coreui/RebelSansDisplay-VF.woff2') format('woff2-variations');
+  src: local('Plus Jakarta Sans'), local('Inter');
   font-weight: 300 800;
   font-display: swap;
 }
@@ -29,8 +22,8 @@
   --color-muted: #5a4652;
   --color-soft: #f3f3f1;
   --color-line: rgba(54, 34, 1, 0.16);
-  --font-display: RebelSansDisplay, sans-serif;
-  --font-body: RebelSansText, sans-serif;
+  --font-display: 'Plus Jakarta Sans', RebelSansDisplay, sans-serif;
+  --font-body: 'Plus Jakarta Sans', RebelSansText, sans-serif;
 }
 
 @layer base {
@@ -49,7 +42,7 @@
     min-width: 0;
     width: 100%;
     overflow-x: clip;
-    font-family: RebelSansText, sans-serif;
+    font-family: 'Plus Jakarta Sans', RebelSansText, sans-serif;
     color: #1d0c17;
     background: #fff;
     -webkit-font-smoothing: antialiased;

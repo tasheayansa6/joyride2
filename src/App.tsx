@@ -16,6 +16,7 @@ import Home from './pages/Home'
 import Login from './pages/Login'
 import Ride from './pages/Ride'
 import Rider from './pages/Rider'
+import Admin from './pages/Admin'
 
 export default function App() {
   return (
@@ -37,6 +38,10 @@ export default function App() {
       <Route path="/business/signup" element={<BusinessSignup />} />
       <Route path="/ride" element={<Ride />} />
       <Route path="/login" element={<Login />} />
+      <Route path="/admin" element={<Admin />} />
+      <Route path="/admin/drivers" element={<Admin />} />
+      <Route path="/admin/safety" element={<Admin />} />
+      <Route path="/admin/payments" element={<Admin />} />
       <Route path="/signup" element={<Navigate to="/business/signup" replace />} />
       <Route path="/auth" element={<Navigate to="/login" replace />} />
       <Route path="*" element={<Navigate to="/" replace />} />
