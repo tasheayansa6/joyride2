@@ -38,12 +38,12 @@ export default function Signup() {
   }
 
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center bg-soft px-4 py-10">
+    <div className="flex min-h-svh flex-col items-center justify-center bg-[#FFE6F4] px-4 py-10">
       <div className="mb-5">
         <LanguagePicker />
       </div>
 
-      <div className="w-full max-w-[420px] rounded-2xl border border-line bg-white p-8 shadow-[0_8px_40px_rgba(26,43,46,0.10)]">
+      <div className="w-full max-w-[420px] rounded-2xl bg-white p-8 shadow-[0_8px_40px_rgba(29,12,23,0.12)]">
         <JoyRideLogo size={36} to="/" />
 
         {step === 'done' ? (

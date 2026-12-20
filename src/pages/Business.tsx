@@ -151,7 +151,7 @@ const faqs = [
 
 function FeatureIcon({ type }: { type: (typeof features)[number]['icon'] }) {
   return (
-    <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-purple text-white">
+    <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#FF00BF] text-white">
       {type === 'shield' ? (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M12 3l7 3v5c0 4.5-2.8 7.8-7 9-4.2-1.2-7-4.5-7-9V6l7-3z" stroke="currentColor" strokeWidth="1.8" />
@@ -257,7 +257,7 @@ export default function Business() {
               <ul className="mt-8 list-none space-y-6 p-0">
                 {solutionItems.map((item) => (
                   <li key={item.title} className="flex gap-4">
-                    <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-purple/15 text-[14px] text-purple">
+                    <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#FF00BF]/15 text-[14px] text-[#FF00BF]">
                       ◆
                     </span>
                     <div>
@@ -359,14 +359,14 @@ export default function Business() {
               {cases.map((c) => (
                 <article key={c.brand}>
                   <img src={c.img} alt="" className="aspect-[3/2] w-full object-cover" />
-                  <p className="mt-4 m-0 text-[13px] font-semibold tracking-[0.04em] text-purple uppercase">
+                  <p className="mt-4 m-0 text-[13px] font-semibold tracking-[0.04em] text-[#FF00BF] uppercase">
                     {c.brand}
                   </p>
                   <p className="mt-1 m-0 text-[13px] text-muted">{c.place}</p>
                   <p className="mt-3 text-[16px] leading-6 text-ink">{c.body}</p>
                   <Link
                     to="/business/customers"
-                    className="mt-3 inline-block text-[15px] font-medium text-purple underline underline-offset-2"
+                    className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
                   >
                     {c.cta}
                   </Link>
@@ -395,7 +395,7 @@ export default function Business() {
                 Questions? Our Addis support team is here —{' '}
                 <a
                   href="mailto:business@joyride.et"
-                  className="underline decoration-purple underline-offset-2"
+                  className="underline decoration-[#FF00BF] underline-offset-2"
                 >
                   business@joyride.et
                 </a>{' '}

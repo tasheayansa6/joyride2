@@ -87,7 +87,7 @@ export default function Driver() {
                   />
                   <span>
                     I agree to Joy Ride&apos;s{' '}
-                    <Link to="/terms" className="text-purple underline underline-offset-2">
+                    <Link to="/terms" className="text-[#FF00BF] underline underline-offset-2">
                       Terms of Service
                     </Link>
                   </span>

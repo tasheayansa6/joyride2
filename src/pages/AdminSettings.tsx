@@ -5,7 +5,7 @@ const rows = [
   ['SOS SLA', '60 seconds', 'Safety desk'],
   ['KYC SLA', '24 hours', 'Driver success'],
   ['Support hours', '24/7', '112 always on'],
-  ['Brand', '#0A8F3C / #F5C518', 'Do not use other primaries'],
+  ['Brand', '#820076 / #FF00BF', 'Do not use other primaries'],
 ]
 
 export default function AdminSettings() {

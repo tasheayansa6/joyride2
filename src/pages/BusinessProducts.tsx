@@ -178,7 +178,7 @@ export default function BusinessProducts() {
                   },
                 ].map((item) => (
                   <li key={item.title} className="flex gap-4">
-                    <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-purple/15 text-purple">
+                    <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#FF00BF]/15 text-[#FF00BF]">
                       ◆
                     </span>
                     <div>

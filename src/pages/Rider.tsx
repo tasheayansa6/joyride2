@@ -191,12 +191,12 @@ export default function Rider() {
                     className="text-[42px] font-bold leading-none tracking-tight"
                     style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
                   >
-                    <span className="text-purple">joy ride</span>
+                    <span className="text-[#FF00BF]">joy ride</span>
                     <span className="text-white">go</span>
                   </span>
                   <div className="grid grid-cols-3 gap-2.5">
                     {Array.from({ length: 9 }).map((_, i) => (
-                      <span key={i} className="h-2.5 w-2.5 rounded-full bg-purple" />
+                      <span key={i} className="h-2.5 w-2.5 rounded-full bg-[#FF00BF]" />
                     ))}
                   </div>
                 </div>

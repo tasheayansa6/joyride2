@@ -87,7 +87,7 @@ export default function BusinessCustomers() {
                 <article key={s.title}>
                   <img src={s.img} alt="" className="aspect-[16/10] w-full object-cover" />
                   <h2 className="mt-4 m-0 text-[18px] font-semibold leading-snug">{s.title}</h2>
-                  <Link to="/business/resources" className="mt-3 inline-block text-[15px] font-medium text-purple underline">
+                  <Link to="/business/resources" className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline">
                     {s.cta}
                   </Link>
                 </article>
