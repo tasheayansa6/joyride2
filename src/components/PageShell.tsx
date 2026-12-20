@@ -89,3 +89,64 @@ export function StepGrid({
     </div>
   )
 }
+
+/** Shared content band for secondary pages — keeps spacing/type consistent */
+export function ContentBand({
+  kicker,
+  title,
+  lead,
+  children,
+  tint = 'soft',
+  center = false,
+}: {
+  kicker?: string
+  title?: string
+  lead?: string
+  children: React.ReactNode
+  tint?: 'soft' | 'white'
+  center?: boolean
+}) {
+  return (
+    <section className={tint === 'soft' ? 'bg-soft' : 'bg-white'}>
+      <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
+        {title || lead || kicker ? (
+          <div className={`mb-10 ${center ? 'section-head is-center' : 'section-head'}`}>
+            {kicker ? <p className="eyebrow">{kicker}</p> : null}
+            {title ? <h2 className="h-section">{title}</h2> : null}
+            {lead ? <p className="p-lead max-w-[560px]">{lead}</p> : null}
+          </div>
+        ) : null}
+        {children}
+      </div>
+    </section>
+  )
+}
+
+export function MidCta({
+  title,
+  lead,
+  cta,
+}: {
+  title: string
+  lead: string
+  cta: { to: string; label: string }
+}) {
+  return (
+    <section className="bg-white">
+      <div className="module-inner px-4 py-14 sm:px-6 sm:py-16 lg:px-10">
+        <div className="rounded-2xl bg-purple px-6 py-10 text-white sm:px-10 sm:py-12">
+          <h2 className="m-0 max-w-[640px] text-[28px] font-bold leading-tight tracking-[-0.025em] sm:text-[36px]">
+            {title}
+          </h2>
+          <p className="mt-3 m-0 max-w-[520px] text-[17px] leading-7 text-white/90">{lead}</p>
+          <Link
+            to={cta.to}
+            className="mt-8 inline-flex h-12 items-center justify-center rounded-full bg-white px-7 text-[15px] font-semibold text-purple"
+          >
+            {cta.label}
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}

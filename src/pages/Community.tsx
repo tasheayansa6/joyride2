@@ -1,4 +1,4 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const rules = [
   {
@@ -29,18 +29,37 @@ const rules = [
 
 export default function Community() {
   return (
-    <PageShell>
+    <PageShell variant="home">
       <PageHero
         kicker="Community"
         title="Guidelines for riders and drivers"
         lead="Clear rules so every trip across Ethiopia feels accountable — same brand, two apps, one standard."
         cta={{ to: '/safety', label: 'See safety tools' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={rules} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="Accountability"
+        title="What happens when guidelines are broken"
+        lead="We protect the trip first, then review fairly."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Report in Help', body: 'Riders and drivers can flag a trip with notes and media if needed.' },
+            { title: 'Safety reviews', body: 'Admin Safety desk checks GPS, ratings, and prior history.' },
+            { title: 'Action', body: 'Warning, temporary hold, or permanent ban — based on severity.' },
+            { title: 'Follow-up', body: 'Serious cases may include 112 or insurance. You get a status update.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="The standard we share" tint="white">
+        <CardGrid items={rules} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Need to report something now?"
+        lead="For emergencies call 112. For trip issues, open Help in the app or on the web."
+        cta={{ to: '/help', label: 'Go to Help' }}
+      />
     </PageShell>
   )
 }

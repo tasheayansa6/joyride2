@@ -45,7 +45,11 @@ export default function BusinessEbooks() {
       <main>
         <section className="bg-soft">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1 className="h-hero">Welcome to Joy Ride Business Ebooks</h1>
+            <p className="eyebrow">Ebooks</p>
+            <h1 className="h-hero max-w-[760px]">Welcome to Joy Ride Business Ebooks</h1>
+            <p className="p-lead max-w-[560px]">
+              Practical guides for finance, HR, and operations teams rolling out Joy Ride Business.
+            </p>
           </div>
         </section>
 

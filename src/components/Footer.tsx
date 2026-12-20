@@ -3,9 +3,11 @@ import { JoyRideLogo } from './JoyRideLogo'
 
 const footer = {
   Rider: [
-    { label: 'Sign up to ride', to: '/ride' },
+    { label: 'Sign up to ride', to: '/signup' },
     { label: 'Ride options', to: '/rider' },
     { label: 'Airports', to: '/airports' },
+    { label: 'Payments', to: '/payments' },
+    { label: 'Joy Up', to: '/joy-up' },
     { label: 'Safety', to: '/safety' },
     { label: 'Help', to: '/help' },
   ],
@@ -14,11 +16,13 @@ const footer = {
     { label: 'Earnings', to: '/earnings' },
     { label: 'Requirements', to: '/requirements' },
     { label: 'Insurance', to: '/insurance' },
+    { label: 'Joy Rewards', to: '/rewards' },
     { label: 'Safety', to: '/safety' },
   ],
   Business: [
     { label: 'Joy Ride Business', to: '/business' },
     { label: 'Solutions', to: '/business/solutions' },
+    { label: 'Customers', to: '/business/customers' },
     { label: 'Get started', to: '/business/signup' },
     { label: 'Contact sales', to: '/business/contact' },
   ],
@@ -26,12 +30,20 @@ const footer = {
     { label: 'Cities', to: '/cities' },
     { label: 'Careers', to: '/careers' },
     { label: 'Press', to: '/press' },
+    { label: 'Community', to: '/community' },
     { label: 'Terms', to: '/terms' },
     { label: 'Privacy', to: '/privacy' },
   ],
 } as const
 
-const cities = ['Addis Ababa', 'Adama', 'Hawassa', 'Bahir Dar', 'Mekelle', 'Dire Dawa']
+const cities = [
+  { label: 'Addis Ababa', to: '/cities' },
+  { label: 'Adama', to: '/cities' },
+  { label: 'Hawassa', to: '/cities' },
+  { label: 'Bahir Dar', to: '/cities' },
+  { label: 'Mekelle', to: '/cities' },
+  { label: 'Dire Dawa', to: '/cities' },
+]
 
 export function Footer() {
   return (
@@ -65,7 +77,16 @@ export function Footer() {
           <p className="m-0 mb-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-muted">
             Cities
           </p>
-          <p className="m-0 text-[14px] text-muted">{cities.join(' · ')}</p>
+          <p className="m-0 text-[14px] text-muted">
+            {cities.map((c, i) => (
+              <span key={c.label}>
+                {i > 0 ? ' · ' : null}
+                <Link to={c.to} className="hover:text-ink hover:underline">
+                  {c.label}
+                </Link>
+              </span>
+            ))}
+          </p>
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">

@@ -286,9 +286,9 @@ export default function BusinessSolutions() {
                   {t('createAccount')}
                 </Link>
                 <p className="mt-4 text-[14px]">
-                  <a href="https://help.joyride.et" className="font-medium text-purple underline">
+                  <Link to="/help" className="font-medium text-purple underline">
                     Visit our Help Center »
-                  </a>
+                  </Link>
                 </p>
               </form>
             </div>

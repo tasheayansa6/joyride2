@@ -93,7 +93,11 @@ export default function BusinessProductUpdates() {
       <main>
         <section className="bg-purple">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1 className="h-hero !text-white">Welcome to Joy Ride Business Product Updates</h1>
+            <p className="eyebrow !text-pink">Updates</p>
+            <h1 className="h-hero max-w-[760px] !text-white">Welcome to Joy Ride Business Product Updates</h1>
+            <p className="p-lead max-w-[560px] !text-white/85">
+              New Concierge tools, invoice options, and Ethiopia city launches — in one place.
+            </p>
           </div>
         </section>
 

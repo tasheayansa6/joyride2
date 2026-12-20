@@ -165,7 +165,11 @@ export default function BusinessBlog() {
       <main>
         <section className="bg-[#F8E8F5]">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1 className="h-hero">Welcome to the Joy Ride Business Blog</h1>
+            <p className="eyebrow">Blog</p>
+            <h1 className="h-hero max-w-[760px]">Welcome to the Joy Ride Business Blog</h1>
+            <p className="p-lead max-w-[560px]">
+              Product stories, healthcare access, and travel tips for Ethiopian organizations.
+            </p>
           </div>
         </section>
 

@@ -1,9 +1,9 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const items = [
   {
     title: 'Express Pay',
-    body: 'Cash out to TeleBirr or CBE Birr in about one to two hours after a trip clears.',
+    body: 'Cash out to Telebirr or CBE Birr in about one to two hours after a trip clears.',
   },
   {
     title: 'Weekly summary',
@@ -25,14 +25,33 @@ export default function Earnings() {
       <PageHero
         kicker="Earnings"
         title="How earning with Joy Ride works"
-        lead="Clear ETB totals in the Driver app. Same purple system as the passenger product."
+        lead="Clear ETB totals in the Driver app. Know what you keep before you go online."
         cta={{ to: '/driver', label: 'Apply to drive' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={items} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="Cash out"
+        title="From trip complete to money in your wallet"
+        lead="No surprise hold times — see status in the Driver app."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Finish the trip', body: 'Passenger rates; fare and tip post to your Earn tab.' },
+            { title: 'Review totals', body: 'Base fare, tip, and any bonus show as separate lines in ETB.' },
+            { title: 'Cash out', body: 'Send Express Pay to Telebirr or CBE Birr when you are ready.' },
+            { title: 'Track payout', body: 'Status updates in-app until the transfer lands.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="What drivers ask about most" tint="white">
+        <CardGrid items={items} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Ready to earn on your schedule?"
+        lead="Apply once. After KYC, go online in Addis and keep 100% of tips."
+        cta={{ to: '/driver', label: 'Start driver apply' }}
+      />
     </PageShell>
   )
 }

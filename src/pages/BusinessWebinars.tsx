@@ -68,7 +68,11 @@ export default function BusinessWebinars() {
       <main>
         <section className="bg-[#F8E8F5]">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1 className="h-hero">Joy Ride Business webinars for Ethiopia</h1>
+            <p className="eyebrow">Webinars</p>
+            <h1 className="h-hero max-w-[760px]">Joy Ride Business webinars for Ethiopia</h1>
+            <p className="p-lead max-w-[560px]">
+              Live sessions on employee travel, healthcare access, and city coverage.
+            </p>
             <p className="p-lead mx-auto max-w-[640px] text-center">
               Live and on-demand sessions for Ethiopian employers, clinics, banks, and universities
               — from Addis Ababa to the regions.

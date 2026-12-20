@@ -14,7 +14,7 @@ const cities = [
 
 export default function Cities() {
   return (
-    <PageShell>
+    <PageShell variant="home">
       <PageHero
         kicker="Cities"
         title="Ride-hailing across Ethiopia"

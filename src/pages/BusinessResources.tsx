@@ -132,20 +132,11 @@ export default function BusinessResources() {
     <div>
       <Header variant="business" />
       <main>
-        <section style={{ background: '#ebe4f5' }}>
+        <section className="bg-soft">
           <div className="module-inner px-6 py-14 lg:px-10 lg:py-16">
-            <h1
-              className="m-0 max-w-[780px] text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(32px, 4.5vw, 48px)',
-                fontWeight: 600,
-                lineHeight: 1.12,
-              }}
-            >
-              Welcome to the Joy Ride Business Resource Center
-            </h1>
-            <p className="mt-5 max-w-[640px] text-[17px] leading-[26px] text-ink">
+            <p className="eyebrow">Resources</p>
+            <h1 className="h-hero max-w-[780px]">Welcome to the Joy Ride Business Resource Center</h1>
+            <p className="p-lead max-w-[640px]">
               This is where we keep our webinars, ebooks, and other tools that can help you make the
               most of Joy Ride Business. Take a browse around.
             </p>

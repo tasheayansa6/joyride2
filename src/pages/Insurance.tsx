@@ -1,4 +1,4 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const items = [
   {
@@ -24,11 +24,30 @@ export default function Insurance() {
         lead="Upload your policy in the driver app. Admin reviews it before you take jobs."
         cta={{ to: '/driver', label: 'Become a driver' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={items} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="KYC"
+        title="How insurance gets approved"
+        lead="Same checklist the admin desk uses — no surprises at go-online."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Upload policy', body: 'Photo of a valid third-party (or comprehensive) policy for your vehicle.' },
+            { title: 'Admin review', body: 'Driver success checks dates, plate, and coverage within about 24 hours.' },
+            { title: 'Go online', body: 'Once approved, insurance status shows green in the Driver app.' },
+            { title: 'Renew on time', body: 'We remind you before expiry so you are not forced offline mid-week.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="What cover means on the road" tint="white">
+        <CardGrid items={items} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Have your documents ready?"
+        lead="Apply, upload license + insurance, and start the KYC queue."
+        cta={{ to: '/requirements', label: 'See full requirements' }}
+      />
     </PageShell>
   )
 }

@@ -1,4 +1,4 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const items = [
   {
@@ -25,14 +25,33 @@ export default function Rewards() {
       <PageHero
         kicker="Joy Rewards"
         title="Give rides. Earn points. Score rewards."
-        lead="The same brand language as the Driver app — lime accents on purple, clear ETB value."
+        lead="Stay online, keep ratings high, and unlock partner perks in ETB value."
         cta={{ to: '/driver', label: 'Start driving' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={items} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="Tiers"
+        title="How points turn into perks"
+        lead="Transparent progress in the Driver app Earn tab."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Complete trips', body: 'Every finished ride adds points. Cancellations do not.' },
+            { title: 'Keep ratings up', body: 'Higher average ratings unlock Silver and Gold faster.' },
+            { title: 'Redeem', body: 'Spend points at fuel and service partners, or hold for bigger rewards.' },
+            { title: 'Stack bonuses', body: 'Peak city bonuses still pay — rewards sit on top, never instead.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="What you can unlock" tint="white">
+        <CardGrid items={items} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Drive more. Earn more."
+        lead="Apply, go online, and watch Joy Rewards grow with every trip."
+        cta={{ to: '/earnings', label: 'See earnings' }}
+      />
     </PageShell>
   )
 }

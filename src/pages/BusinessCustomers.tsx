@@ -62,18 +62,9 @@ export default function BusinessCustomers() {
       <main>
         <section className="bg-white">
           <div className="module-inner px-6 py-14 lg:px-10 lg:py-16">
-            <h1
-              className="m-0 max-w-[720px] text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(32px, 4.5vw, 48px)',
-                fontWeight: 600,
-                lineHeight: 1.12,
-              }}
-            >
-              Our customers put their people first
-            </h1>
-            <p className="mt-5 max-w-[640px] text-[17px] leading-[26px] text-ink">
+            <p className="eyebrow">Customers</p>
+            <h1 className="h-hero max-w-[760px]">Our customers put their people first</h1>
+            <p className="p-lead max-w-[640px]">
               See how Ethiopian organizations — from hospitals to banks and universities — improve
               people&apos;s lives and move business forward with Joy Ride Business.
             </p>

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const tools = [
   {
@@ -30,32 +30,51 @@ const tools = [
 
 export default function Safety() {
   return (
-    <PageShell>
+    <PageShell variant="home">
       <PageHero
         kicker="Safety"
         title="Built so every ride in Ethiopia feels accountable"
         lead="Passenger app, driver app, and admin desk share the same safety playbook: verify people, share trips, and reach 112 fast."
         cta={{ to: '/ride', label: 'Get a ride' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <h2 className="h-section">Tools in both apps</h2>
-          <p className="p-lead mb-8 max-w-[520px] text-muted">
-            Same purple brand, same emergency number, two roles.
-          </p>
-          <CardGrid items={tools} />
-          <p className="mt-10 m-0 text-[15px] text-ink">
-            Emergency now:{' '}
-            <a href="tel:112" className="font-semibold text-purple underline">
-              Call 112
-            </a>
-            {' · '}
-            <Link to="/help" className="font-semibold underline">
-              Help Center
-            </Link>
-          </p>
-        </div>
-      </section>
+      <ContentBand
+        kicker="Playbook"
+        title="What happens when you tap SOS"
+        lead="Same flow for riders and drivers — Safety desk first, 112 when needed."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Tap SOS', body: 'In the active trip screen. Location and trip ID go to Safety immediately.' },
+            { title: 'Desk responds', body: 'Dispatchers in Addis open the trip, call you, and stay on the line.' },
+            { title: 'Escalate if needed', body: 'We help you reach 112 and keep the ride record for follow-up.' },
+            { title: 'Aftercare', body: 'Trip is reviewed. Accounts can be held while Safety finishes the case.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="Tools in both apps" lead="Same purple brand, same emergency number, two roles." tint="white">
+        <CardGrid items={tools} tint="soft" />
+        <p className="mt-10 m-0 text-[15px] text-ink">
+          Emergency now:{' '}
+          <a href="tel:112" className="font-semibold text-purple underline">
+            Call 112
+          </a>
+          {' · '}
+          <Link to="/help" className="font-semibold underline">
+            Help Center
+          </Link>
+          {' · '}
+          <Link to="/community" className="font-semibold underline">
+            Community guidelines
+          </Link>
+        </p>
+      </ContentBand>
+      <MidCta
+        title="Ride with tools that stay on"
+        lead="Create an account, share every trip, and know 112 is one tap away."
+        cta={{ to: '/signup', label: 'Sign up to ride' }}
+      />
     </PageShell>
   )
 }

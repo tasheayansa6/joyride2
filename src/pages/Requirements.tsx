@@ -1,4 +1,4 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const items = [
   { title: 'Age & license', body: '21+ with a valid Ethiopian driving license for the vehicle class.' },
@@ -18,11 +18,30 @@ export default function Requirements() {
         lead="Clear list. Same checklist the admin KYC queue uses."
         cta={{ to: '/driver', label: 'Apply with your phone' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={items} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="Apply flow"
+        title="From download to first trip"
+        lead="Most drivers finish KYC within a day once documents are clear."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'Install Driver app', body: 'Separate from the passenger app — look for Joy Ride Driver.' },
+            { title: 'Submit documents', body: 'License, ID, libre, insurance, and vehicle photos.' },
+            { title: 'Pass KYC', body: 'Admin reviews. You get an in-app notice when you can go online.' },
+            { title: 'Take your first job', body: 'Go online in your city, accept a trip, and earn in ETB.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="Checklist" lead="Bring these before you start the apply form." tint="white">
+        <CardGrid items={items} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Ready to apply?"
+        lead="Meet the checklist, then open the Driver app apply flow."
+        cta={{ to: '/driver', label: 'Become a driver' }}
+      />
     </PageShell>
   )
 }

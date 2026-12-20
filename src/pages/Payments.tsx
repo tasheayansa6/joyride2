@@ -1,4 +1,4 @@
-import { CardGrid, PageHero, PageShell } from '../components/PageShell'
+import { CardGrid, ContentBand, MidCta, PageHero, PageShell, StepGrid } from '../components/PageShell'
 
 const items = [
   {
@@ -21,18 +21,37 @@ const items = [
 
 export default function Payments() {
   return (
-    <PageShell>
+    <PageShell variant="home">
       <PageHero
         kicker="Payments"
         title="Pay and get paid in Ethiopian Birr"
         lead="Passenger Wallet and Driver Earn use the same rails — TeleBirr, bank, cash."
         cta={{ to: '/help', label: 'Get help' }}
       />
-      <section className="bg-soft">
-        <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
-          <CardGrid items={items} />
-        </div>
-      </section>
+      <ContentBand
+        kicker="Riders"
+        title="How paying for a trip works"
+        lead="Always see the ETB total before you confirm."
+        tint="soft"
+        center
+      >
+        <StepGrid
+          steps={[
+            { title: 'See the fare', body: 'Quote includes base fare. Tolls or wait time may adjust the total.' },
+            { title: 'Choose how to pay', body: 'Cash, Telebirr, CBE Birr, or card — pick in the passenger app.' },
+            { title: 'Ride', body: 'Driver sees payment method. Receipt lands in your trip history.' },
+            { title: 'Tip if you want', body: 'Tips go 100% to the driver and show separately from the fare.' },
+          ]}
+        />
+      </ContentBand>
+      <ContentBand title="Ways to pay and cash out" tint="white">
+        <CardGrid items={items} tint="soft" />
+      </ContentBand>
+      <MidCta
+        title="Need help with a payment?"
+        lead="Wallet issues, failed TeleBirr, or Business invoices — Help can route you."
+        cta={{ to: '/help', label: 'Open Help' }}
+      />
     </PageShell>
   )
 }

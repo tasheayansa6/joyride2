@@ -279,7 +279,7 @@ export default function BusinessProducts() {
                 </Link>
                 <p className="mt-4 text-[14px]">
                   I still have questions.{' '}
-                  <a href="/business#contact" className="font-medium text-purple underline">
+                  <a href="/business/contact" className="font-medium text-purple underline">
                     Connect me with support »
                   </a>
                 </p>
