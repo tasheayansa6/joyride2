@@ -27,7 +27,7 @@ export default function BusinessLogin() {
       <div className="w-full max-w-[420px] rounded-2xl bg-white px-8 py-9 shadow-[0_8px_40px_rgba(29,12,23,0.1)]">
         <Link to="/business" className="inline-flex items-baseline gap-1.5" aria-label="Joy Ride Business">
           <span
-            className="text-[28px] font-bold leading-none text-[#FF00BF]"
+            className="text-[28px] font-bold leading-none text-purple"
             style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             joy ride

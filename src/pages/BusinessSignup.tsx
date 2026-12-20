@@ -41,11 +41,11 @@ export default function BusinessSignup() {
   return (
     <div className="flex min-h-svh flex-col lg:flex-row">
       {/* Left marketing panel */}
-      <aside className="bg-[#1a0a14] px-8 py-10 text-white lg:w-[42%] lg:px-12 lg:py-14">
+      <aside className="bg-[#0a2e18] px-8 py-10 text-white lg:w-[42%] lg:px-12 lg:py-14">
         <div className="flex items-center justify-between gap-4">
           <Link to="/business" className="inline-flex items-baseline gap-1.5" aria-label="Joy Ride Business">
             <span
-              className="text-[28px] font-bold leading-none text-[#FF00BF]"
+              className="text-[28px] font-bold leading-none text-purple"
               style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
             >
               joy ride

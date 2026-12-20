@@ -67,7 +67,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               <Link to="/login" className={cell} style={{ borderRight: '1px solid rgba(54,34,1,0.16)' }}>
                 {t('logIn')}
               </Link>
-              <Link to="/ride" className={cell} style={{ borderRight: '1px solid rgba(54,34,1,0.16)' }}>
+              <Link to="/signup" className={cell} style={{ borderRight: '1px solid rgba(54,34,1,0.16)' }}>
                 {t('signUp')}
               </Link>
               <div className={`${cell} !px-3`}>
@@ -100,7 +100,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               { to: '/safety', label: 'Safety' },
               { to: '/help', label: t('help') },
               { to: '/login', label: t('logIn') },
-              { to: '/ride', label: t('signUp') },
+              { to: '/signup', label: t('signUp') },
             ]}
             onClose={() => setOpen(false)}
           />
@@ -148,7 +148,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
             <Link to="/login" className="text-[15px] font-semibold hover:underline">
               {t('logIn')}
             </Link>
-            <Link to="/ride" className="btn-outline">
+            <Link to="/signup" className="btn-outline">
               {t('signUp')}
             </Link>
             <LanguagePicker />
@@ -170,7 +170,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               { to: '/driver', label: t('driver') },
               { to: '/business', label: t('business') },
               { to: '/login', label: t('logIn') },
-              { to: '/ride', label: t('signUp') },
+              { to: '/signup', label: t('signUp') },
             ]}
             onClose={() => setOpen(false)}
           />
@@ -214,7 +214,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
             <Link to="/login" className="text-[15px] font-semibold hover:underline">
               {t('logIn')}
             </Link>
-            <Link to="/ride" className="btn-outline">
+            <Link to="/signup" className="btn-outline">
               {t('signUp')}
             </Link>
             <LanguagePicker />
@@ -236,7 +236,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               { to: '/driver', label: t('driver') },
               { to: '/business', label: t('business') },
               { to: '/login', label: t('logIn') },
-              { to: '/ride', label: t('signUp') },
+              { to: '/signup', label: t('signUp') },
             ]}
             onClose={() => setOpen(false)}
           />
@@ -278,7 +278,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
             <Link to="/login" className="text-[15px] font-semibold hover:underline">
               {t('logIn')}
             </Link>
-            <Link to="/ride" className="btn-outline">
+            <Link to="/signup" className="btn-outline">
               {t('signUp')}
             </Link>
             <LanguagePicker />
@@ -299,7 +299,7 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
             { to: '/driver', label: t('driver') },
             { to: '/business', label: t('business') },
             { to: '/login', label: t('logIn') },
-            { to: '/ride', label: t('signUp') },
+            { to: '/signup', label: t('signUp') },
           ]}
           onClose={() => setOpen(false)}
         />

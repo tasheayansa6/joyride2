@@ -180,7 +180,7 @@ export default function BusinessResources() {
                               ? '/business/resources/ebooks'
                               : '/business/resources/webinars'
                       }
-                      className="mt-4 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
+                      className="mt-4 inline-block text-[15px] font-medium text-purple underline underline-offset-2"
                     >
                       {r.cta}
                     </Link>

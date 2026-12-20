@@ -1,7 +1,7 @@
 import { CardGrid, PageHero, PageShell } from '../components/PageShell'
 
 const notes = [
-  { title: 'Brand', body: 'Joy Ride. Purple #820076, pink #FF00BF, ink #1D0C17. Wordmark is two words, lowercase.' },
+  { title: 'Brand', body: 'Joy Ride. Green #0A8F3C, yellow #F5C518, ink #1A2B2E. Wordmark is two words, lowercase.' },
   { title: 'Products', body: 'Passenger app, Driver app (separate), Admin web, Joy Ride Business.' },
   { title: 'Coverage', body: 'Addis Ababa, Adama, Hawassa, Bahir Dar, Mekelle, Dire Dawa.' },
 ]

@@ -56,8 +56,8 @@ export default function Help() {
               </Link>
             ))}
           </div>
-          <div className="mt-10 rounded-2xl bg-[#1D0C17] p-8 text-white">
-            <p className="eyebrow !text-[#FF00BF]">Emergency</p>
+          <div className="mt-10 rounded-2xl bg-[#0a2e18] p-8 text-white">
+            <p className="eyebrow !text-purple">Emergency</p>
             <h2 className="mt-2 text-[28px] font-semibold">If you are in danger, call 112</h2>
             <p className="mt-2 max-w-[480px] text-[15px] text-[#d8c8d2]">
               Then open SOS in the passenger or driver app so our desk can keep the trip open.

@@ -14,16 +14,17 @@
   font-display: swap;
 }
 
+/* Joy Ride palette — inspired by Feres green trust + RIDE yellow energy */
 @theme {
-  --color-pink: #ff00bf;
-  --color-purple: #820076;
-  --color-purple-hover: #6b0061;
-  --color-ink: #1d0c17;
-  --color-muted: #5a4652;
-  --color-soft: #f3f3f1;
-  --color-line: rgba(54, 34, 1, 0.16);
-  --color-lime: #c8e66b;
-  --color-ok: #12805c;
+  --color-pink: #f5c518;
+  --color-purple: #0a8f3c;
+  --color-purple-hover: #087a33;
+  --color-ink: #1a2b2e;
+  --color-muted: #4a5c62;
+  --color-soft: #f0f7f2;
+  --color-line: rgba(26, 43, 46, 0.14);
+  --color-lime: #53d498;
+  --color-ok: #0a8f3c;
   --font-display: 'Plus Jakarta Sans', RebelSansDisplay, sans-serif;
   --font-body: 'Plus Jakarta Sans', RebelSansText, sans-serif;
 }
@@ -45,7 +46,7 @@
     width: 100%;
     overflow-x: clip;
     font-family: 'Plus Jakarta Sans', RebelSansText, sans-serif;
-    color: #1d0c17;
+    color: #1a2b2e;
     background: #fff;
     -webkit-font-smoothing: antialiased;
     padding-left: env(safe-area-inset-left);
@@ -75,7 +76,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #820076;
+    outline: 2px solid #0a8f3c;
     outline-offset: 2px;
   }
 
@@ -103,7 +104,7 @@
     overflow: visible;
     clip: auto;
     white-space: nowrap;
-    background: #820076;
+    background: #0a8f3c;
     color: #fff;
     border-radius: 8px;
     font-size: 14px;
@@ -120,7 +121,7 @@
     height: 52px;
     padding: 0 24px;
     border-radius: 999px;
-    background: #820076;
+    background: #0a8f3c;
     color: #fff;
     font-size: 15px;
     font-weight: 600;
@@ -133,7 +134,7 @@
   }
 
   .btn:hover {
-    background: #6b0061;
+    background: #087a33;
   }
 
   .btn-pink {
@@ -143,8 +144,8 @@
     height: 52px;
     padding: 0 28px;
     border-radius: 999px;
-    background: #ff00bf;
-    color: #fff;
+    background: #f5c518;
+    color: #1a2b2e;
     font-size: 15px;
     font-weight: 600;
     border: 0;
@@ -152,7 +153,7 @@
   }
 
   .btn-pink:hover {
-    background: #e000a8;
+    background: #e0b310;
   }
 
   .btn-outline {
@@ -162,16 +163,16 @@
     height: 40px;
     padding: 0 18px;
     border-radius: 40px;
-    border: 1.5px solid #1d0c17;
+    border: 1.5px solid #1a2b2e;
     background: #fff;
-    color: #1d0c17;
+    color: #1a2b2e;
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
   }
 
   .btn-outline:hover {
-    background: #f7f7f7;
+    background: #f0f7f2;
   }
 
   .field {
@@ -179,16 +180,16 @@
     width: 100%;
     height: 52px;
     padding: 0 16px;
-    border: 1.5px solid rgba(54, 34, 1, 0.28);
+    border: 1.5px solid rgba(26, 43, 46, 0.28);
     border-radius: 12px;
     font-size: 16px;
     font-family: inherit;
-    color: #1d0c17;
+    color: #1a2b2e;
     background: #fff;
   }
 
   .field:focus {
-    outline: 2px solid #820076;
+    outline: 2px solid #0a8f3c;
     outline-offset: 1px;
   }
 
@@ -199,13 +200,13 @@
     width: 100%;
     height: 52px;
     padding: 0 16px;
-    border: 1.5px solid rgba(54, 34, 1, 0.28);
+    border: 1.5px solid rgba(26, 43, 46, 0.28);
     border-radius: 12px;
     background: #fff;
   }
 
   .field-phone:focus-within {
-    outline: 2px solid #820076;
+    outline: 2px solid #0a8f3c;
     outline-offset: 1px;
   }
 
@@ -216,7 +217,7 @@
     margin-top: 16px;
     font-size: 15px;
     font-weight: 400;
-    color: #1d0c17;
+    color: #1a2b2e;
   }
 
   .link-row:hover {
@@ -229,7 +230,7 @@
     font-size: clamp(36px, 5vw, 52px);
     font-weight: 600;
     line-height: 1.1;
-    color: #1d0c17;
+    color: #1a2b2e;
   }
 
   .h-section {
@@ -238,7 +239,7 @@
     font-size: 28px;
     font-weight: 600;
     line-height: 34px;
-    color: #1d0c17;
+    color: #1a2b2e;
   }
 
   @media (min-width: 768px) {
@@ -253,7 +254,7 @@
     font-size: 17px;
     line-height: 26px;
     font-weight: 400;
-    color: #1d0c17;
+    color: #1a2b2e;
   }
 
   .eyebrow {
@@ -262,7 +263,7 @@
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #820076;
+    color: #0a8f3c;
   }
 
   .module {

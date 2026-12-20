@@ -72,7 +72,7 @@ export default function Home() {
               >
                 {t('worldAwaitsBody')}
               </p>
-              <Link to="/ride" className="btn mt-6 w-full sm:mt-7 sm:w-auto">
+              <Link to="/signup" className="btn mt-6 w-full sm:mt-7 sm:w-auto">
                 {t('signUpToRide')}
               </Link>
             </div>
@@ -118,7 +118,7 @@ export default function Home() {
               <p className="p-lead max-w-[460px]">
                 No matter your destination, we&apos;ll get you where you need to go
               </p>
-              <Link to="/ride" className="btn mt-8">
+              <Link to="/signup" className="btn mt-8">
                 Sign up to ride
               </Link>
               <Link to="/rider" className="link-row block">

@@ -83,10 +83,10 @@ export function AdminShell({
   children: ReactNode
 }) {
   return (
-    <div className="flex min-h-svh bg-[#F6F5F7] font-[inherit] text-ink">
-      <aside className="hidden w-56 shrink-0 bg-[#1D0C17] p-5 text-white md:flex md:flex-col">
+    <div className="flex min-h-svh bg-[#f0f7f2] font-[inherit] text-ink">
+      <aside className="hidden w-56 shrink-0 bg-[#0a2e18] p-5 text-white md:flex md:flex-col">
         <p className="mb-6 text-[18px] font-extrabold tracking-tight">
-          joy ride <span className="text-[11px] font-semibold text-[#FF00BF]">ADMIN</span>
+          joy ride <span className="text-[11px] font-semibold text-pink">ADMIN</span>
         </p>
         <nav className="flex flex-col gap-1">
           {nav.map((item) => (

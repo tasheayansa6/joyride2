@@ -86,7 +86,7 @@ export default function BusinessWebinars() {
               <p className="mt-3 text-[16px] leading-6 text-muted">{featured.body}</p>
               <Link
                 to="/business/contact"
-                className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
+                className="mt-3 inline-block text-[15px] font-medium text-purple underline underline-offset-2"
               >
                 Watch webinar
               </Link>
@@ -102,7 +102,7 @@ export default function BusinessWebinars() {
                   <p className="mt-2 text-[15px] leading-6 text-muted">{item.body}</p>
                   <Link
                     to="/business/contact"
-                    className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
+                    className="mt-3 inline-block text-[15px] font-medium text-purple underline underline-offset-2"
                   >
                     Watch webinar
                   </Link>

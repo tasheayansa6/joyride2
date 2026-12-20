@@ -95,7 +95,7 @@ export default function Rider() {
             />
             <div>
               <h1 className="h-hero">{t('oneApp')}</h1>
-              <Link to="/ride" className="btn mt-8">
+              <Link to="/signup" className="btn mt-8">
                 {t('signUp')}
               </Link>
             </div>
@@ -112,7 +112,7 @@ export default function Rider() {
                 a driver in seconds, or help you find the nearest bike or scooter — whether you&apos;re
                 heading into work, exploring a new city, or meeting friends.
               </p>
-              <Link to="/ride" className="btn mt-8">
+              <Link to="/signup" className="btn mt-8">
                 {t('signUpToRide')}
               </Link>
             </div>
@@ -191,12 +191,12 @@ export default function Rider() {
                     className="text-[42px] font-bold leading-none tracking-tight"
                     style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
                   >
-                    <span className="text-[#FF00BF]">joy ride</span>
+                    <span className="text-purple">joy ride</span>
                     <span className="text-white">go</span>
                   </span>
                   <div className="grid grid-cols-3 gap-2.5">
                     {Array.from({ length: 9 }).map((_, i) => (
-                      <span key={i} className="h-2.5 w-2.5 rounded-full bg-[#FF00BF]" />
+                      <span key={i} className="h-2.5 w-2.5 rounded-full bg-purple" />
                     ))}
                   </div>
                 </div>

@@ -40,6 +40,7 @@ import Press from './pages/Press'
 import Requirements from './pages/Requirements'
 import Rewards from './pages/Rewards'
 import Safety from './pages/Safety'
+import Signup from './pages/Signup'
 
 export default function App() {
   return (
@@ -87,7 +88,7 @@ export default function App() {
         <Route path="reports" element={<AdminReports />} />
         <Route path="settings" element={<AdminSettings />} />
       </Route>
-      <Route path="/signup" element={<Navigate to="/business/signup" replace />} />
+      <Route path="/signup" element={<Signup />} />
       <Route path="/auth" element={<Navigate to="/login" replace />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
