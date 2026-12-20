@@ -22,7 +22,7 @@ export function StatusBadge({
 }) {
   const cls =
     tone === 'ok'
-      ? 'bg-[#e8f8f1] text-[#12805C]'
+      ? 'bg-ok/15 text-ok'
       : tone === 'warn'
         ? 'bg-[#fff4e0] text-[#B54708]'
         : tone === 'bad'
@@ -114,7 +114,7 @@ export function AdminShell({
             <b className="text-[15px]">{title}</b>
             <p className="m-0 hidden text-[12px] text-muted sm:block">Joy Ride Ethiopia PLC · operations</p>
           </div>
-          <span className="rounded-full bg-[#e8f8f1] px-3 py-1 text-[12px] font-bold text-[#12805C]">
+          <span className="rounded-full bg-ok/15 px-3 py-1 text-[12px] font-bold text-ok">
             ● 412 drivers online
           </span>
         </header>

@@ -163,19 +163,9 @@ export default function BusinessBlog() {
     <div>
       <Header variant="business" />
       <main>
-        <section style={{ background: '#fce8f3' }}>
+        <section className="bg-[#F8E8F5]">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1
-              className="m-0 text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(32px, 4.5vw, 48px)',
-                fontWeight: 600,
-                lineHeight: 1.12,
-              }}
-            >
-              Welcome to the Joy Ride Business Blog
-            </h1>
+            <h1 className="h-hero">Welcome to the Joy Ride Business Blog</h1>
           </div>
         </section>
 

@@ -82,23 +82,8 @@ export default function Home() {
         <section id="drive" className="bg-soft">
           <div className="mx-auto grid w-full max-w-[1200px] items-center gap-8 px-4 py-10 sm:gap-10 sm:px-6 sm:py-14 md:grid-cols-2 md:gap-14 lg:px-12 lg:py-20">
             <div className="min-w-0">
-              <h2
-                className="m-0 text-ink"
-                style={{
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
-                  fontSize: 'clamp(28px, 6vw, 42px)',
-                  fontWeight: 600,
-                  lineHeight: 1.15,
-                }}
-              >
-                {t('shiftEarnings')}
-              </h2>
-              <p
-                className="m-0 max-w-[460px] text-ink"
-                style={{ marginTop: 16, fontSize: 16, lineHeight: '26px' }}
-              >
-                {t('shiftEarningsBody')}
-              </p>
+              <h2 className="h-section">{t('shiftEarnings')}</h2>
+              <p className="p-lead max-w-[460px]">{t('shiftEarningsBody')}</p>
               <div className="mt-6 flex w-full flex-col items-stretch gap-4 sm:mt-8 sm:items-start">
                 <Link to="/driver" className="btn w-full sm:w-auto">
                   {t('applyToDrive')}

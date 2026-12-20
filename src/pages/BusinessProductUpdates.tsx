@@ -91,19 +91,9 @@ export default function BusinessProductUpdates() {
     <div>
       <Header variant="business" />
       <main>
-        <section style={{ background: '#5c3dff' }}>
+        <section className="bg-purple">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1
-              className="m-0 text-white"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(28px, 4vw, 44px)',
-                fontWeight: 600,
-                lineHeight: 1.15,
-              }}
-            >
-              Welcome to Joy Ride Business Product Updates
-            </h1>
+            <h1 className="h-hero !text-white">Welcome to Joy Ride Business Product Updates</h1>
           </div>
         </section>
 

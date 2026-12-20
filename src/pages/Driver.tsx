@@ -50,17 +50,7 @@ export default function Driver() {
         <section className="bg-white">
           <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-12 md:grid-cols-2 md:gap-14 lg:px-12 lg:py-16">
             <div>
-              <h1
-                className="m-0 text-ink"
-                style={{
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
-                  fontSize: 'clamp(36px, 5vw, 52px)',
-                  fontWeight: 600,
-                  lineHeight: 1.1,
-                }}
-              >
-                Make every day payday
-              </h1>
+              <h1 className="h-hero">Make every day payday</h1>
               <form
                 className="mt-8 max-w-[420px]"
                 onSubmit={(e) => {

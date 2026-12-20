@@ -184,13 +184,7 @@ export default function Business() {
           <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-14 md:grid-cols-2 md:gap-14 lg:px-12 lg:py-20">
             <div>
               <h1
-                className="m-0 text-ink"
-                style={{
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
-                  fontSize: 'clamp(36px, 5vw, 52px)',
-                  fontWeight: 600,
-                  lineHeight: 1.1,
-                }}
+                className="h-hero"
               >
                 {t('openDoor')}
               </h1>

@@ -282,15 +282,7 @@ export default function Rider() {
 
             <div className="relative mx-auto grid max-w-[1200px] items-end gap-8 px-6 py-14 md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-6 lg:px-12 lg:py-20">
               <div className="order-2 md:order-1">
-                <h2
-                  className="m-0 text-ink"
-                  style={{
-                    fontFamily: "'Plus Jakarta Sans', sans-serif",
-                    fontSize: 'clamp(32px, 4vw, 48px)',
-                    fontWeight: 600,
-                    lineHeight: 1.1,
-                  }}
-                >
+                <h2 className="h-section">
                   Your airport
                   <br />
                   ride.

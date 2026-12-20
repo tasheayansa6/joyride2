@@ -66,20 +66,10 @@ export default function BusinessWebinars() {
     <div>
       <Header variant="business" />
       <main>
-        <section style={{ background: '#ebe4f5' }}>
+        <section className="bg-[#F8E8F5]">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1
-              className="m-0 text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(28px, 4vw, 44px)',
-                fontWeight: 600,
-                lineHeight: 1.15,
-              }}
-            >
-              Joy Ride Business webinars for Ethiopia
-            </h1>
-            <p className="mx-auto mt-4 max-w-[640px] text-[17px] leading-[26px] text-ink">
+            <h1 className="h-hero">Joy Ride Business webinars for Ethiopia</h1>
+            <p className="p-lead mx-auto max-w-[640px] text-center">
               Live and on-demand sessions for Ethiopian employers, clinics, banks, and universities
               — from Addis Ababa to the regions.
             </p>

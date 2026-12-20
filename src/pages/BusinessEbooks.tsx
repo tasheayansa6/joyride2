@@ -43,19 +43,9 @@ export default function BusinessEbooks() {
     <div>
       <Header variant="business" />
       <main>
-        <section style={{ background: '#ececec' }}>
+        <section className="bg-soft">
           <div className="module-inner px-6 py-14 text-center lg:px-10 lg:py-16">
-            <h1
-              className="m-0 text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(28px, 4vw, 44px)',
-                fontWeight: 600,
-                lineHeight: 1.15,
-              }}
-            >
-              Welcome to Joy Ride Business Ebooks
-            </h1>
+            <h1 className="h-hero">Welcome to Joy Ride Business Ebooks</h1>
           </div>
         </section>
 
