@@ -33,12 +33,12 @@ export function PageHero({
 }) {
   return (
     <section className="bg-white">
-      <div className="module-inner px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
+      <div className="module-inner px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
         {kicker ? <p className="eyebrow">{kicker}</p> : null}
-        <h1 className="h-hero max-w-[720px]">{title}</h1>
-        <p className="p-lead max-w-[560px] text-muted">{lead}</p>
+        <h1 className="h-hero max-w-[760px]">{title}</h1>
+        <p className="p-lead max-w-[560px]">{lead}</p>
         {cta ? (
-          <Link to={cta.to} className="btn mt-8">
+          <Link to={cta.to} className="btn mt-9">
             {cta.label}
           </Link>
         ) : null}
@@ -55,14 +55,35 @@ export function CardGrid({
   tint?: 'soft' | 'white'
 }) {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((item) => (
         <article
           key={item.title}
-          className={`rounded-2xl border border-line p-6 ${tint === 'soft' ? 'bg-white' : 'bg-soft'}`}
+          className={`panel ${tint === 'soft' ? 'bg-white' : 'bg-soft'}`}
         >
-          <h3 className="m-0 text-[18px] font-semibold text-ink">{item.title}</h3>
-          <p className="mt-2 m-0 text-[15px] leading-6 text-muted">{item.body}</p>
+          <h3 className="h-card">{item.title}</h3>
+          <p className="p-body">{item.body}</p>
+        </article>
+      ))}
+    </div>
+  )
+}
+
+/** Numbered step row — Feres/RIDE-style process template */
+export function StepGrid({
+  steps,
+}: {
+  steps: { title: string; body: string }[]
+}) {
+  return (
+    <div className="step-grid">
+      {steps.map((step, i) => (
+        <article key={step.title} className="step-item">
+          <span className="step-num" aria-hidden="true">
+            {i + 1}
+          </span>
+          <h3 className="h-step">{step.title}</h3>
+          <p className="p-body">{step.body}</p>
         </article>
       ))}
     </div>

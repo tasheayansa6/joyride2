@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Footer } from '../components/Footer'
 import { Header } from '../components/Header'
+import { StepGrid } from '../components/PageShell'
 import { img } from '../data/images'
 import { useLang } from '../i18n/LanguageContext'
 
@@ -66,16 +67,47 @@ export default function Home() {
             />
             <div className="min-w-0 md:pr-4">
               <h1 className="h-hero">{t('worldAwaits')}</h1>
-              <p
-                className="m-0 max-w-[440px] text-ink"
-                style={{ marginTop: 16, fontSize: 16, lineHeight: '26px', fontWeight: 400 }}
-              >
-                {t('worldAwaitsBody')}
-              </p>
-              <Link to="/signup" className="btn mt-6 w-full sm:mt-7 sm:w-auto">
+              <p className="p-lead max-w-[460px]">{t('worldAwaitsBody')}</p>
+              <Link to="/signup" className="btn mt-7 w-full sm:mt-8 sm:w-auto">
                 {t('signUpToRide')}
               </Link>
             </div>
+          </div>
+        </section>
+
+        {/* Process template — same structure as local ride apps (steps, not colors) */}
+        <section className="module bg-white" aria-labelledby="how-heading">
+          <div className="module-inner">
+            <div className="section-head is-center">
+              <p className="eyebrow">How it works</p>
+              <h2 id="how-heading" className="h-section">
+                Four steps to your next trip
+              </h2>
+              <p className="p-lead max-w-[520px]">
+                Clear flow from request to rating — set pickup, meet your driver, pay your way, then
+                help the next rider with a quick rate.
+              </p>
+            </div>
+            <StepGrid
+              steps={[
+                {
+                  title: 'Choose your ride',
+                  body: 'Set pickup in one tap and pick Standard, Priority, Wait & Save, or XL.',
+                },
+                {
+                  title: 'Meet your driver',
+                  body: 'Track the car live. See driver name, plate, and ETB fare before you go.',
+                },
+                {
+                  title: 'Pay how you want',
+                  body: 'Cash, Telebirr, CBE Birr, or card. Tips stay with your driver.',
+                },
+                {
+                  title: 'Rate the trip',
+                  body: 'Share how it went. Ratings keep Joy Ride safer for everyone in Ethiopia.',
+                },
+              ]}
+            />
           </div>
         </section>
 
@@ -137,10 +169,10 @@ export default function Home() {
                 give back. All with one membership. Free for your first month, then ETB 299/mo after
                 that. Cancel anytime.
               </p>
-              <ul className="mt-6 list-none space-y-3 p-0">
+              <ul className="mt-7 list-none space-y-3.5 p-0">
                 {membership.map((item) => (
-                  <li key={item} className="flex gap-3 text-[15px] leading-6 text-ink">
-                    <span className="mt-1.5 inline-block h-2 w-2 shrink-0 rounded-full bg-purple" />
+                  <li key={item} className="flex gap-3 text-[16px] leading-7 tracking-[-0.01em] text-ink">
+                    <span className="mt-2.5 inline-block h-2 w-2 shrink-0 rounded-full bg-purple" />
                     {item}
                   </li>
                 ))}
@@ -148,7 +180,7 @@ export default function Home() {
               <Link to="/rider" className="btn mt-8">
                 Try 1 month free
               </Link>
-              <p className="mt-4 max-w-[480px] text-[12px] leading-5 text-muted">
+              <p className="p-meta mt-4 max-w-[480px]">
                 *Joy Credits earning excludes shared rides and Joy Ride Business rides. Subject to Terms.
               </p>
             </div>
@@ -160,21 +192,21 @@ export default function Home() {
 
         <section className="module bg-white">
           <div className="module-inner">
-            <div className="max-w-[640px]">
+            <div className="section-head">
               <h2 className="h-section">How you get there is up to you</h2>
               <p className="p-lead">
                 We&apos;ve got options to get you where you&apos;re going. Choose a ride that suits
                 your mood and budget.*
               </p>
             </div>
-            <div className="mt-10 overflow-hidden rounded-2xl border border-line">
+            <div className="mt-10 overflow-hidden rounded-2xl border border-line bg-white">
               {rideTypes.map((ride, i) => {
                 const open = openRide === ride.title
                 return (
                   <button
                     key={ride.title}
                     type="button"
-                    className="flex w-full items-center justify-between gap-4 bg-white px-5 py-5 text-left"
+                    className="flex w-full items-center justify-between gap-4 bg-white px-5 py-6 text-left sm:px-6"
                     style={{ borderTop: i === 0 ? 'none' : '1px solid rgba(54,34,1,0.16)' }}
                     aria-expanded={open}
                     onClick={() => setOpenRide(open ? null : ride.title)}
@@ -182,8 +214,8 @@ export default function Home() {
                     <div className="flex items-center gap-4">
                       <img src={ride.icon} alt="" className="h-12 w-[72px] object-contain" />
                       <div>
-                        <p className="m-0 text-[17px] font-semibold">{ride.title}</p>
-                        {open ? <p className="mt-1 m-0 text-[15px] text-muted">{ride.blurb}</p> : null}
+                        <p className="h-step">{ride.title}</p>
+                        {open ? <p className="p-body !mt-1.5">{ride.blurb}</p> : null}
                       </div>
                     </div>
                     <span className="text-muted" aria-hidden="true">
@@ -193,7 +225,7 @@ export default function Home() {
                 )
               })}
             </div>
-            <p className="mt-4 text-[12px] text-muted">
+            <p className="p-meta mt-4">
               *Availability of bikes, scooters, and ride types varies by region.
             </p>
           </div>
@@ -262,7 +294,7 @@ export default function Home() {
 
         <section id="trust" className="module bg-white" aria-labelledby="trust-heading">
           <div className="module-inner">
-            <div className="max-w-[640px]">
+            <div className="section-head">
               <h2 id="trust-heading" className="h-section">
                 Trusted for everyday journeys
               </h2>
@@ -271,16 +303,18 @@ export default function Home() {
                 drivers, and reliable pickups.
               </p>
             </div>
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <div className="mt-10 grid gap-5 md:grid-cols-3">
               {testimonials.map((item) => (
                 <article
                   key={item.name}
-                  className="flex h-full flex-col justify-between gap-4 rounded-2xl border border-line bg-soft p-6"
+                  className="panel flex h-full flex-col justify-between gap-5 bg-soft"
                 >
-                  <p className="m-0 text-[15px] leading-6 text-ink">&ldquo;{item.quote}&rdquo;</p>
+                  <p className="m-0 text-[16px] leading-7 tracking-[-0.01em] text-ink">
+                    &ldquo;{item.quote}&rdquo;
+                  </p>
                   <div>
-                    <p className="m-0 text-[15px] font-semibold text-ink">{item.name}</p>
-                    <p className="m-0 mt-1 text-[13px] text-muted">{item.role}</p>
+                    <p className="h-step !text-[16px]">{item.name}</p>
+                    <p className="p-meta">{item.role}</p>
                   </div>
                 </article>
               ))}
@@ -294,7 +328,7 @@ export default function Home() {
               ].map((label) => (
                 <li
                   key={label}
-                  className="rounded-xl border border-line bg-white px-4 py-3 text-[14px] font-semibold text-ink"
+                  className="rounded-xl border border-line bg-white px-4 py-3.5 text-[15px] font-semibold tracking-[-0.01em] text-ink"
                 >
                   {label}
                 </li>
@@ -305,18 +339,16 @@ export default function Home() {
 
         <section id="download" className="module bg-soft">
           <div className="module-inner">
-            <div className="max-w-[720px] text-left sm:text-center sm:mx-auto">
+            <div className="section-head is-center">
               <h2 className="h-section">Two mobile apps + admin web</h2>
-              <p className="p-lead sm:mx-auto">
+              <p className="p-lead">
                 Passenger and Driver are separate mobile apps. Operations runs on Admin web —
                 rides, KYC, payments, and Safety / 112.
               </p>
             </div>
-            <div className="mt-10 grid gap-8 lg:grid-cols-3">
-              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
-                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
-                  1 · Passenger app
-                </p>
+            <div className="mt-10 grid gap-6 lg:grid-cols-3">
+              <div className="panel px-6 py-8 text-center">
+                <p className="eyebrow !mb-0">1 · Passenger app</p>
                 <img
                   src={img.qrRider}
                   alt="QR code to download the Joy Ride rider app"
@@ -324,18 +356,16 @@ export default function Home() {
                   decoding="async"
                   className="mx-auto mt-4 h-36 w-auto object-contain"
                 />
-                <p className="mt-4 text-[17px] font-semibold">Joy Ride</p>
-                <p className="mt-1 text-[14px] text-muted">Request rides, pay in ETB, stay safe.</p>
+                <p className="h-card mt-4">Joy Ride</p>
+                <p className="p-body">Request rides, pay in ETB, stay safe.</p>
                 <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
                   <Link to="/ride" className="btn">
                     Get the rider app
                   </Link>
                 </div>
               </div>
-              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
-                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
-                  2 · Driver app
-                </p>
+              <div className="panel px-6 py-8 text-center">
+                <p className="eyebrow !mb-0">2 · Driver app</p>
                 <img
                   src={img.qrDriver}
                   alt="QR code to download the Joy Ride driver app"
@@ -343,18 +373,16 @@ export default function Home() {
                   decoding="async"
                   className="mx-auto mt-4 h-36 w-auto object-contain"
                 />
-                <p className="mt-4 text-[17px] font-semibold">Joy Ride Driver</p>
-                <p className="mt-1 text-[14px] text-muted">Go online, accept jobs, cash out.</p>
+                <p className="h-card mt-4">Joy Ride Driver</p>
+                <p className="p-body">Go online, accept jobs, cash out.</p>
                 <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
                   <Link to="/driver" className="btn">
                     Get the driver app
                   </Link>
                 </div>
               </div>
-              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
-                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-pink">
-                  3 · Admin web
-                </p>
+              <div className="panel px-6 py-8 text-center">
+                <p className="eyebrow !mb-0 !text-pink">3 · Admin web</p>
                 <div className="mx-auto mt-4 flex h-36 w-full max-w-[220px] items-center justify-center rounded-xl bg-[#1D0C17] text-left px-4">
                   <div>
                     <p className="m-0 text-[14px] font-bold text-white">
@@ -364,8 +392,8 @@ export default function Home() {
                     <p className="mt-1 m-0 text-[11px] text-[#d8c8d2]">Payments · Cities · Reports</p>
                   </div>
                 </div>
-                <p className="mt-4 text-[17px] font-semibold">Operations desk</p>
-                <p className="mt-1 text-[14px] text-muted">Desktop dashboard for dispatch &amp; KYC.</p>
+                <p className="h-card mt-4">Operations desk</p>
+                <p className="p-body">Desktop dashboard for dispatch &amp; KYC.</p>
                 <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
                   <Link to="/admin" className="btn">
                     Open admin

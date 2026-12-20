@@ -43,16 +43,16 @@ export default function Login() {
         <JoyRideLogo size={36} to="/" />
         {step === 'done' ? (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">Welcome back</h1>
-            <p className="mt-2 text-[15px] text-muted">You&apos;re signed in. Ready to ride.</p>
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">Welcome back</h1>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">You&apos;re signed in. Ready to ride.</p>
             <Link to="/ride" className="btn mt-8 w-full">
               Get a ride
             </Link>
           </>
         ) : step === 'code' ? (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">Enter code</h1>
-            <p className="mt-2 text-[15px] text-muted">
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">Enter code</h1>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">
               Sent to +251 {phone.replace(/\s/g, '')}. Demo: any 4 digits.
             </p>
             <form className="mt-8" onSubmit={submitCode}>
@@ -73,10 +73,10 @@ export default function Login() {
           </>
         ) : (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">
               {t('welcomeBack')}
             </h1>
-            <p className="mt-2 text-[15px] text-muted">{t('textCode')}</p>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">{t('textCode')}</p>
 
             <form className="mt-8" onSubmit={submitPhone}>
               <div className="field-phone">

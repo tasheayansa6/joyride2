@@ -48,8 +48,8 @@ export default function Signup() {
 
         {step === 'done' ? (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">You&apos;re in</h1>
-            <p className="mt-2 text-[15px] text-muted">
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">You&apos;re in</h1>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">
               Welcome, {name.trim()}. Your passenger account is ready for Addis Ababa rides in ETB.
             </p>
             <Link to="/ride" className="btn mt-8 w-full">
@@ -61,8 +61,8 @@ export default function Signup() {
           </>
         ) : step === 'code' ? (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">Confirm your number</h1>
-            <p className="mt-2 text-[15px] text-muted">
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">Confirm your number</h1>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">
               We sent a code to +251 {phone.replace(/\s/g, '')}. Demo: enter any 4 digits.
             </p>
             <form className="mt-8" onSubmit={submitCode}>
@@ -94,8 +94,8 @@ export default function Signup() {
           </>
         ) : (
           <>
-            <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">Create your account</h1>
-            <p className="mt-2 text-[15px] text-muted">
+            <h1 className="mt-6 text-[30px] font-bold leading-[1.1] tracking-[-0.03em] text-ink">Create your account</h1>
+            <p className="mt-3 text-[16px] leading-6 tracking-[-0.01em] text-muted">
               Passenger signup for Joy Ride Ethiopia. Driver? Use the Driver app apply flow.
             </p>
             <form className="mt-8 space-y-4" onSubmit={submitDetails}>
