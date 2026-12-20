@@ -9,6 +9,8 @@ const nav = [
   { to: '/admin/safety', label: 'Safety' },
   { to: '/admin/payments', label: 'Payments' },
   { to: '/admin/cities', label: 'Cities' },
+  { to: '/admin/reports', label: 'Reports' },
+  { to: '/admin/settings', label: 'Settings' },
 ] as const
 
 export function StatusBadge({

@@ -156,13 +156,13 @@ export default function BusinessSignup() {
 
             <p className="pt-1 text-[12px] leading-5 text-muted">
               By creating this account, I agree to the{' '}
-              <a href="#" className="underline">
+              <Link to="/terms" className="underline">
                 Joy Ride Business Terms of Service
-              </a>{' '}
+              </Link>{' '}
               and{' '}
-              <a href="#" className="underline">
+              <Link to="/privacy" className="underline">
                 Joy Ride Privacy Policy
-              </a>
+              </Link>
               .
             </p>
 

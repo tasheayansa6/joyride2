@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joy Ride — Figma Design Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #820076;
+      --primary-dark: #6b0061;
+      --pink: #FF00BF;
+      --ink: #1D0C17;
+      --muted: #5A4652;
+      --line: #E8E2E5;
+      --surface: #FFFFFF;
+      --canvas: #F3F3F1;
+      --danger: #E31B23;
+      --lime: #C8E66B;
+      --soft: #F8E8F5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background: #1a1a1a;
+      color: #fff;
+      min-height: 100vh;
+      padding: 40px;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 36px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .top h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.03em; }
+    .top p { color: #aaa; font-size: 14px; max-width: 520px; line-height: 1.5; }
+    .tokens {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .swatch {
+      width: 72px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #2a2a2a;
+      font-size: 10px;
+      text-align: center;
+      color: #ccc;
+    }
+    .swatch i {
+      display: block;
+      height: 36px;
+    }
+    .swatch span { display: block; padding: 6px 4px 8px; }
+    .board {
+      display: flex;
+      gap: 48px;
+      overflow-x: auto;
+      padding-bottom: 40px;
+      align-items: flex-start;
+    }
+    .frame {
+      flex: 0 0 auto;
+    }
+    .frame-label {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .phone {
+      width: 390px;
+      height: 844px;
+      background: var(--canvas);
+      border-radius: 40px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 24px 80px rgba(0,0,0,.45);
+      border: 8px solid #111;
+      color: var(--ink);
+    }
+    .status {
+      height: 44px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 0 28px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--surface);
+    }
+    .screen { height: calc(100% - 44px); display: flex; flex-direction: column; }
+    .pad { padding: 20px 24px; }
+    .logo {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--primary);
+    }
+    .h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
+    .sub { color: var(--muted); font-size: 15px; line-height: 1.45; margin-top: 8px; }
+    .btn {
+      height: 54px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      border: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-ghost { background: transparent; color: var(--primary); border: 1.5px solid var(--line); }
+    .btn-danger { background: var(--danger); color: #fff; gap: 8px; }
+    .stack { display: flex; flex-direction: column; gap: 12px; }
+    .spacer { flex: 1; }
+    .hero-art {
+      height: 280px;
+      margin: 16px -24px;
+      background:
+        radial-gradient(circle at 70% 40%, rgba(255,0,191,.35), transparent 50%),
+        linear-gradient(160deg, #820076 0%, #4a0044 100%);
+      position: relative;
+    }
+    .hero-art::after {
+      content: "Addis Ababa rides";
+      position: absolute;
+      left: 24px;
+      bottom: 24px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .tabs {
+      height: 72px;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .tabs .on { color: var(--primary); }
+    .map {
+      flex: 1;
+      background:
+        linear-gradient(#e8e2e5 1px, transparent 1px) 0 0 / 40px 40px,
+        linear-gradient(90deg, #e8e2e5 1px, transparent 1px) 0 0 / 40px 40px,
+        #ede8eb;
+      position: relative;
+    }
+    .sheet {
+      background: var(--surface);
+      border-radius: 24px 24px 0 0;
+      padding: 16px 20px 12px;
+      box-shadow: 0 -8px 32px rgba(29,12,23,.08);
+    }
+    .field {
+      background: var(--canvas);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .field strong { color: var(--ink); font-weight: 600; display: block; }
+    .chip-row { display: flex; gap: 8px; margin: 8px 0 12px; }
+    .chip {
+      background: var(--soft);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+    .avatar {
+      width: 64px; height: 64px; border-radius: 32px;
+      background: var(--ink); color: var(--pink);
+      display: grid; place-items: center; font-weight: 800; font-size: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat {
+      background: var(--soft);
+      border-radius: 14px;
+      padding: 14px 8px;
+      text-align: center;
+    }
+    .stat b { display: block; font-size: 20px; color: var(--primary-dark); }
+    .stat span { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .menu {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+    .row:last-child { border-bottom: 0; }
+    .dot {
+      width: 22px; height: 22px; border-radius: 6px;
+      background: var(--soft); color: var(--primary);
+      display: grid; place-items: center; font-size: 12px; font-weight: 800;
+    }
+    .chev { margin-left: auto; color: var(--muted); }
+    .label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 8px 0; }
+    .header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 12px 12px; background: var(--surface);
+    }
+    .header h2 { font-size: 20px; font-weight: 800; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .tile {
+      background: var(--canvas);
+      border-radius: 18px;
+      min-height: 110px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .tile.center { align-items: center; justify-content: center; gap: 8px; text-align: center; min-height: 118px; }
+    .sticker {
+      align-self: flex-end;
+      width: 52px; height: 52px;
+      background: var(--lime);
+      border-radius: 16px;
+      display: grid; place-items: center;
+      transform: rotate(6deg);
+      font-size: 22px;
+    }
+    .form-field {
+      background: var(--canvas);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+    .form-field label { display: block; font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+    .form-field .val { font-size: 15px; font-weight: 600; }
+    .note {
+      margin-top: 28px;
+      color: #888;
+      font-size: 13px;
+      line-height: 1.6;
+      max-width: 900px;
+    }
+    .note code { background: #2a2a2a; padding: 2px 6px; border-radius: 4px; color: #ddd; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <h1>Joy Ride · Mobile UI Kit</h1>
+      <p>Figma-style board for the Expo rider app. Tokens match joyride2: purple <b>#820076</b>, pink <b>#FF00BF</b>. Import into Figma via html.to.design or recreate from these frames.</p>
+    </div>
+    <div class="tokens">
+      <div class="swatch"><i style="background:#820076"></i><span>#820076</span></div>
+      <div class="swatch"><i style="background:#FF00BF"></i><span>#FF00BF</span></div>
+      <div class="swatch"><i style="background:#1D0C17"></i><span>#1D0C17</span></div>
+      <div class="swatch"><i style="background:#F3F3F1"></i><span>#F3F3F1</span></div>
+      <div class="swatch"><i style="background:#C8E66B"></i><span>#C8E66B</span></div>
+      <div class="swatch"><i style="background:#E31B23"></i><span>#E31B23</span></div>
+    </div>
+  </div>
+
+  <div class="board">
+    <!-- Welcome -->
+    <div class="frame">
+      <div class="frame-label">01 · Welcome</div>
+      <div class="phone">
+        <div class="status"><span>9:41</span><span>●●●</span></div>
+        <div class="screen pad stack" style="gap:16px">
+          <div class="logo">joy ride</div>
+          <div class="hero-art"></div>
+          <div class="h1">Ride across Addis with confidence</div>
+          <p class="sub">Book Economy, Comfort, or XL. Pay in ETB. Stay safe every trip.</p>
+          <div class="spacer"></div>
+          <div class="stack">
+            <div class="btn btn-primary">Create account</div>
+            <div class="btn btn-ghost">Sign in</div>
+            <div style="text-align:center;color:var(--muted);font-weight:600;font-size:14px;padding:8px">Continue as guest</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign in -->
+    <div class="frame">
+      <div class="frame-label">02 · Sign in</div>
+      <div class="phone">
+        <div class="status"><span>9:41</span><span>●●●</span></div>
+        <div class="screen pad stack" style="gap:14px">
+          <div style="font-size:22px">←</div>
+          <div class="logo" style="font-size:28px">joy ride</div>
+          <div class="h1" style="font-size:28px">Welcome back</div>
+          <p class="sub">Sign in with your Ethiopian mobile number.</p>
+          <div class="form-field"><label>Mobile phone</label><div class="val">🇪🇹 +251 9XX XXX XXX</div></div>
+          <div class="form-field"><label>Password</label><div class="val">••••••••</div></div>
+          <div class="btn btn-primary" style="margin-top:8px">Sign in</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home -->
+    <div class="frame">
+      <div class="frame-label">03 · Home</div>
+      <div class="phone">
+        <div class="status"><span>9:41</span><span>●●●</span></div>
+        <div class="screen">
+          <div class="map">
+            <div style="position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 10px rgba(255,0,191,.25)"></div>
+          </div>
+          <div class="sheet">
+            <div class="field"><strong>Current location · Bole</strong></div>
+            <div class="field">Enter destination</div>
+            <div class="chip-row">
+              <div class="chip">Airport</div>
+              <div class="chip">Mexico</div>
+              <div class="chip">CMC</div>
+            </div>
+            <div class="btn btn-primary" style="opacity:.5">See ride options</div>
+          </div>
+          <div class="tabs">
+            <div class="on">Home</div><div>Activity</div><div>Wallet</div><div>Profile</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile signed-in -->
+    <div class="frame">
+      <div class="frame-label">04 · Profile (signed in)</div>
+      <div class="phone">
+        <div class="status"><span>9:41</span><span>●●●</span></div>
+        <div class="screen">
+          <div class="pad stack" style="gap:14px;flex:1;overflow:hidden">
+            <div class="h1" style="font-size:30px">Profile</div>
+            <div class="card" style="display:flex;gap:14px;align-items:center">
+              <div class="avatar">SB</div>
+              <div>
+                <div style="font-weight:800;font-size:18px">Selam Bekele</div>
+                <div style="color:var(--muted);font-size:12px;margin-top:2px">Addis Ababa · +251 911 234 567</div>
+              </div>
+            </div>
+            <!-- NO guest CTA here -->
+            <div class="stats">
+              <div class="stat"><b>4.98</b><span>Rating</span></div>
+              <div class="stat"><b>128</b><span>Trips</span></div>
+              <div class="stat"><b>EN</b><span>Language</span></div>
+            </div>
+            <div class="label">Your account</div>
+            <div class="menu">
+              <div class="row"><div class="dot">N</div>Notifications<span class="chev">›</span></div>
+              <div class="row"><div class="dot">O</div>Order history<span class="chev">›</span></div>
+              <div class="row"><div class="dot">C</div>City rides<span class="chev">›</span></div>
+              <div class="row"><div class="dot">S</div>Saved places<span class="chev">›</span></div>
+              <div class="row"><div class="dot">✓</div>Safety<span class="chev">›</span></div>
+            </div>
+            <div class="btn btn-ghost">Sign out</div>
+          </div>
+          <div class="tabs">
+            <div>Home</div><div>Activity</div><div>Wallet</div><div class="on">Profile</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Safety -->
+    <div class="frame">
+      <div class="frame-label">05 · Safety</div>
+      <div class="phone" style="background:var(--surface)">
+        <div class="status"><span>9:41</span><span>●●●</span></div>
+        <div class="screen">
+          <div class="header">
+            <div style="font-size:22px;width:40px">☰</div>
+            <h2>Safety</h2>
+            <div style="width:40px"></div>
+          </div>
+          <div class="pad stack" style="gap:14px;flex:1">
+            <div class="grid2">
+              <div class="tile center">💬<span>Support</span></div>
+              <div class="tile center">👤+<span>Emergency<br/>contacts</span></div>
+            </div>
+            <div class="btn btn-danger">🔔 Call 112</div>
+            <div style="font-size:20px;font-weight:800;margin-top:4px">How you're protected</div>
+            <div class="grid2">
+              <div class="tile">Proactive safety support<div class="sticker">🛡</div></div>
+              <div class="tile">Drivers verification<div class="sticker">🪪</div></div>
+              <div class="tile">Protecting your privacy<div class="sticker">📞</div></div>
+              <div class="tile">Staying safe on every ride<div class="sticker">🚗</div></div>
+            </div>
+            <div class="tile" style="min-height:100px">Accidents: Steps to take<div class="sticker">⚠</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">
+    <b>How to get this into Figma:</b> Open this file in a browser → use the
+    <code>html.to.design</code> Chrome extension, or screenshot each phone frame and place on a Figma
+    canvas. Design file path: <code>joy-ride-app/design/figma-board.html</code>
+  </p>
+</body>
+</html>

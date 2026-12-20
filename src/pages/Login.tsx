@@ -17,10 +17,7 @@ export default function Login() {
 
       <div className="w-full max-w-[420px] rounded-2xl bg-white p-8 shadow-[0_8px_40px_rgba(29,12,23,0.12)]">
         <JoyRideLogo size={36} to="/" />
-        <h1
-          className="mt-6 text-[28px] font-semibold leading-tight text-ink"
-          style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
-        >
+        <h1 className="mt-6 text-[28px] font-semibold leading-tight text-ink">
           {t('welcomeBack')}
         </h1>
         <p className="mt-2 text-[15px] text-muted">{t('textCode')}</p>

@@ -23,7 +23,23 @@ import AdminDrivers from './pages/AdminDrivers'
 import AdminPayments from './pages/AdminPayments'
 import AdminRiders from './pages/AdminRiders'
 import AdminRides from './pages/AdminRides'
+import AdminReports from './pages/AdminReports'
 import AdminSafety from './pages/AdminSafety'
+import AdminSettings from './pages/AdminSettings'
+import Airports from './pages/Airports'
+import Careers from './pages/Careers'
+import Cities from './pages/Cities'
+import Community from './pages/Community'
+import Earnings from './pages/Earnings'
+import Help from './pages/Help'
+import Insurance from './pages/Insurance'
+import JoyUp from './pages/JoyUp'
+import { Privacy, Terms } from './pages/Legal'
+import Payments from './pages/Payments'
+import Press from './pages/Press'
+import Requirements from './pages/Requirements'
+import Rewards from './pages/Rewards'
+import Safety from './pages/Safety'
 
 export default function App() {
   return (
@@ -45,6 +61,21 @@ export default function App() {
       <Route path="/business/signup" element={<BusinessSignup />} />
       <Route path="/ride" element={<Ride />} />
       <Route path="/login" element={<Login />} />
+      <Route path="/safety" element={<Safety />} />
+      <Route path="/help" element={<Help />} />
+      <Route path="/cities" element={<Cities />} />
+      <Route path="/airports" element={<Airports />} />
+      <Route path="/insurance" element={<Insurance />} />
+      <Route path="/requirements" element={<Requirements />} />
+      <Route path="/earnings" element={<Earnings />} />
+      <Route path="/rewards" element={<Rewards />} />
+      <Route path="/community" element={<Community />} />
+      <Route path="/joy-up" element={<JoyUp />} />
+      <Route path="/payments" element={<Payments />} />
+      <Route path="/careers" element={<Careers />} />
+      <Route path="/press" element={<Press />} />
+      <Route path="/terms" element={<Terms />} />
+      <Route path="/privacy" element={<Privacy />} />
       <Route path="/admin" element={<AdminLayout />}>
         <Route index element={<Admin />} />
         <Route path="rides" element={<AdminRides />} />
@@ -53,6 +84,8 @@ export default function App() {
         <Route path="safety" element={<AdminSafety />} />
         <Route path="payments" element={<AdminPayments />} />
         <Route path="cities" element={<AdminCities />} />
+        <Route path="reports" element={<AdminReports />} />
+        <Route path="settings" element={<AdminSettings />} />
       </Route>
       <Route path="/signup" element={<Navigate to="/business/signup" replace />} />
       <Route path="/auth" element={<Navigate to="/login" replace />} />

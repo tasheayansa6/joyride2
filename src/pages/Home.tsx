@@ -65,17 +65,7 @@ export default function Home() {
               style={{ aspectRatio: '5 / 4' }}
             />
             <div className="min-w-0 md:pr-4">
-              <h1
-                className="m-0 text-ink"
-                style={{
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
-                  fontSize: 'clamp(32px, 8vw, 56px)',
-                  fontWeight: 600,
-                  lineHeight: 1.08,
-                }}
-              >
-                {t('worldAwaits')}
-              </h1>
+              <h1 className="h-hero">{t('worldAwaits')}</h1>
               <p
                 className="m-0 max-w-[440px] text-ink"
                 style={{ marginTop: 16, fontSize: 16, lineHeight: '26px', fontWeight: 400 }}
@@ -257,12 +247,12 @@ export default function Home() {
                 we&apos;re a community built on putting safety first.
               </p>
               <div className="mt-8 flex flex-col items-start gap-4">
-                <Link to="/rider" className="btn">
+                <Link to="/safety" className="btn">
                   Learn more
                 </Link>
-                <a href="#" className="link-row">
+                <Link to="/community" className="link-row">
                   Community guidelines <span aria-hidden="true">→</span>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -277,9 +267,9 @@ export default function Home() {
                 community events, and essentials like groceries and healthcare. Joy Up makes rides
                 more accessible, bringing communities closer.
               </p>
-              <a href="#" className="link-row">
+              <Link to="/joy-up" className="link-row">
                 Learn more about our Joy Up programs <span aria-hidden="true">→</span>
-              </a>
+              </Link>
             </div>
             <img src={img.access} alt="Accessible rides" className="media" />
           </div>

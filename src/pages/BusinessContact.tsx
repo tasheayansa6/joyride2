@@ -14,7 +14,7 @@ const options = [
   {
     title: 'Business Support',
     body: 'I need help with my business account or business profile',
-    href: 'https://help.joyride.et',
+    to: '/help',
   },
   {
     title: 'Driver Support',
@@ -24,12 +24,12 @@ const options = [
   {
     title: 'Rider Support',
     body: 'I need help or have questions about riding with Joy Ride',
-    to: '/rider',
+    to: '/help',
   },
   {
     title: 'Other Help',
     body: 'I have a different question',
-    href: 'https://help.joyride.et',
+    to: '/help',
   },
 ] as const
 
@@ -46,44 +46,23 @@ export default function BusinessContact() {
       <main>
         <section className="bg-white">
           <div className="module-inner px-6 py-14 lg:px-10 lg:py-16">
-            <h1
-              className="m-0 text-ink"
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: 'clamp(32px, 4.5vw, 48px)',
-                fontWeight: 600,
-                lineHeight: 1.12,
-              }}
-            >
-              Get in touch
-            </h1>
+            <h1 className="h-hero">Get in touch</h1>
             <h2 className="mt-8 text-[22px] font-semibold">Who would you like to get in touch with?</h2>
             <p className="mt-2 max-w-[560px] text-[16px] leading-[24px] text-muted">
               Choose the option that best fits your need below
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {options.map((opt) =>
-                'href' in opt ? (
-                  <a
-                    key={opt.title}
-                    href={opt.href}
-                    className="rounded-2xl border border-line bg-soft p-6 transition hover:border-ink"
-                  >
-                    <h3 className="m-0 text-[18px] font-semibold">{opt.title}</h3>
-                    <p className="mt-2 m-0 text-[14px] leading-5 text-muted">{opt.body}</p>
-                  </a>
-                ) : (
-                  <Link
-                    key={opt.title}
-                    to={opt.to}
-                    className="rounded-2xl border border-line bg-soft p-6 transition hover:border-ink"
-                  >
-                    <h3 className="m-0 text-[18px] font-semibold">{opt.title}</h3>
-                    <p className="mt-2 m-0 text-[14px] leading-5 text-muted">{opt.body}</p>
-                  </Link>
-                ),
-              )}
+              {options.map((opt) => (
+                <Link
+                  key={opt.title}
+                  to={opt.to}
+                  className="rounded-2xl border border-line bg-soft p-6 transition hover:border-ink"
+                >
+                  <h3 className="m-0 text-[18px] font-semibold">{opt.title}</h3>
+                  <p className="mt-2 m-0 text-[14px] leading-5 text-muted">{opt.body}</p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>

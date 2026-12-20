@@ -97,6 +97,8 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               { to: '/rider', label: t('rider') },
               { to: '/driver', label: t('driver') },
               { to: '/business', label: t('business') },
+              { to: '/safety', label: 'Safety' },
+              { to: '/help', label: t('help') },
               { to: '/login', label: t('logIn') },
               { to: '/ride', label: t('signUp') },
             ]}
@@ -121,15 +123,15 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               <NavLink to="/rider" className={linkClass}>
                 {t('rider')}
               </NavLink>
-              <a href="/rider#cities" className="text-[15px] font-semibold hover:underline">
+              <NavLink to="/cities" className={linkClass}>
                 {t('cities')}
-              </a>
+              </NavLink>
               <NavLink to="/business" className={linkClass}>
                 {t('businessRides')}
               </NavLink>
-              <a href="/rider#help" className="text-[15px] font-semibold hover:underline">
+              <NavLink to="/help" className={linkClass}>
                 {t('help')}
-              </a>
+              </NavLink>
             </nav>
             <Link to="/ride" className="btn hidden h-11 px-5 sm:inline-flex">
               {t('getARide')}
@@ -187,15 +189,15 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
               <NavLink to="/rider" className={linkClass} end>
                 {t('rider')}
               </NavLink>
-              <a href="#cities" className="text-[15px] font-semibold hover:underline">
+              <NavLink to="/cities" className={linkClass}>
                 {t('cities')}
-              </a>
+              </NavLink>
               <NavLink to="/business" className={linkClass}>
                 {t('businessRides')}
               </NavLink>
-              <a href="#help" className="text-[15px] font-semibold hover:underline">
+              <NavLink to="/help" className={linkClass}>
                 {t('help')}
-              </a>
+              </NavLink>
             </nav>
             <Link to="/ride" className="btn hidden h-11 px-5 sm:inline-flex">
               {t('getARide')}
@@ -256,15 +258,15 @@ export function Header({ variant = 'home' }: { variant?: Variant }) {
             <NavLink to="/driver" className={linkClass}>
               {t('driver')}
             </NavLink>
-            <a href="#earnings" className="text-[15px] font-semibold hover:underline">
+            <NavLink to="/earnings" className={linkClass}>
               {t('earnings')}
-            </a>
-            <a href="#cities" className="text-[15px] font-semibold hover:underline">
+            </NavLink>
+            <NavLink to="/cities" className={linkClass}>
               {t('cities')}
-            </a>
-            <a href="#help" className="text-[15px] font-semibold hover:underline">
+            </NavLink>
+            <NavLink to="/help" className={linkClass}>
               {t('help')}
-            </a>
+            </NavLink>
           </nav>
         </div>
 

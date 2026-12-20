@@ -97,9 +97,9 @@ export default function BusinessLogin() {
         </div>
 
         <p className="mt-6 text-center">
-          <a href="#" className="text-[14px] font-medium text-purple underline underline-offset-2">
+          <Link to="/business/contact" className="text-[14px] font-medium text-purple underline underline-offset-2">
             Get login support
-          </a>
+          </Link>
         </p>
       </div>
 

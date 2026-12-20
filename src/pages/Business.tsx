@@ -370,12 +370,12 @@ export default function Business() {
                   </p>
                   <p className="mt-1 m-0 text-[13px] text-muted">{c.place}</p>
                   <p className="mt-3 text-[16px] leading-6 text-ink">{c.body}</p>
-                  <a
-                    href="#"
+                  <Link
+                    to="/business/customers"
                     className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
                   >
                     {c.cta}
-                  </a>
+                  </Link>
                 </article>
               ))}
             </div>

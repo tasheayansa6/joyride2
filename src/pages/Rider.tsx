@@ -94,17 +94,7 @@ export default function Rider() {
               style={{ aspectRatio: '5 / 4' }}
             />
             <div>
-              <h1
-                className="m-0 text-ink"
-                style={{
-                  fontFamily: "'Plus Jakarta Sans', sans-serif",
-                  fontSize: 'clamp(40px, 5.5vw, 56px)',
-                  fontWeight: 600,
-                  lineHeight: 1.08,
-                }}
-              >
-                {t('oneApp')}
-              </h1>
+              <h1 className="h-hero">{t('oneApp')}</h1>
               <Link to="/ride" className="btn mt-8">
                 {t('signUp')}
               </Link>
@@ -273,9 +263,9 @@ export default function Rider() {
                 maintaining high standards, which start before your very first ride. Our proactive
                 safety features are always on.
               </p>
-              <a href="#airport" className="link-row">
+              <Link to="/safety" className="link-row">
                 See our safety features <span aria-hidden="true">→</span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -382,9 +372,9 @@ export default function Rider() {
                 facilities, grocery stores, or to grandma&apos;s house for a visit — it all requires
                 accessible, dependable transportation. Joy Up helps make that possible.
               </p>
-              <a href="#" className="link-row">
+              <Link to="/joy-up" className="link-row">
                 Learn more about Joy Up <span aria-hidden="true">→</span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>

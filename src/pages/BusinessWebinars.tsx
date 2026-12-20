@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Footer } from '../components/Footer'
 import { Header } from '../components/Header'
 
@@ -93,12 +94,12 @@ export default function BusinessWebinars() {
                 {featured.title}
               </h2>
               <p className="mt-3 text-[16px] leading-6 text-muted">{featured.body}</p>
-              <a
-                href="#"
+              <Link
+                to="/business/contact"
                 className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
               >
                 Watch webinar
-              </a>
+              </Link>
             </article>
 
             <div className="mt-16 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -109,12 +110,12 @@ export default function BusinessWebinars() {
                     {item.title}
                   </h2>
                   <p className="mt-2 text-[15px] leading-6 text-muted">{item.body}</p>
-                  <a
-                    href="#"
+                  <Link
+                    to="/business/contact"
                     className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
                   >
                     Watch webinar
-                  </a>
+                  </Link>
                 </article>
               ))}
             </div>

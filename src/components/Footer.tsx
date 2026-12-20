@@ -5,16 +5,16 @@ const footer = {
   Rider: [
     { label: 'Sign up to ride', to: '/ride' },
     { label: 'Ride options', to: '/rider' },
-    { label: 'Airports', to: '/ride' },
-    { label: 'Safety', to: '/rider' },
-    { label: 'Help', to: '/rider' },
+    { label: 'Airports', to: '/airports' },
+    { label: 'Safety', to: '/safety' },
+    { label: 'Help', to: '/help' },
   ],
   Driver: [
     { label: 'Become a driver', to: '/driver' },
-    { label: 'Earnings', to: '/driver' },
-    { label: 'Requirements', to: '/driver' },
-    { label: 'Insurance', to: '/driver' },
-    { label: 'Safety', to: '/driver' },
+    { label: 'Earnings', to: '/earnings' },
+    { label: 'Requirements', to: '/requirements' },
+    { label: 'Insurance', to: '/insurance' },
+    { label: 'Safety', to: '/safety' },
   ],
   Business: [
     { label: 'Joy Ride Business', to: '/business' },
@@ -23,11 +23,11 @@ const footer = {
     { label: 'Contact sales', to: '/business/contact' },
   ],
   Company: [
-    { label: 'Cities', to: '/' },
-    { label: 'Careers', to: '/' },
-    { label: 'Press', to: '/' },
-    { label: 'Terms', to: '/' },
-    { label: 'Privacy', to: '/' },
+    { label: 'Cities', to: '/cities' },
+    { label: 'Careers', to: '/careers' },
+    { label: 'Press', to: '/press' },
+    { label: 'Terms', to: '/terms' },
+    { label: 'Privacy', to: '/privacy' },
   ],
 } as const
 
@@ -71,9 +71,9 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
           <p className="m-0">© 2026 Joy Ride Ethiopia PLC</p>
           <div className="flex flex-wrap gap-5">
-            <Link to="/">Terms</Link>
-            <Link to="/">Privacy</Link>
-            <Link to="/rider">Safety</Link>
+            <Link to="/terms">Terms</Link>
+            <Link to="/privacy">Privacy</Link>
+            <Link to="/safety">Safety</Link>
           </div>
         </div>
         <p className="mt-3 text-[12px] text-muted">

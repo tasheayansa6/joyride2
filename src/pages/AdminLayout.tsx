@@ -9,6 +9,8 @@ const titles: Record<string, string> = {
   '/admin/safety': 'Safety & SOS',
   '/admin/payments': 'Payments · TeleBirr / CBE',
   '/admin/cities': 'Cities',
+  '/admin/reports': 'Reports',
+  '/admin/settings': 'Settings',
 }
 
 export default function AdminLayout() {

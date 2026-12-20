@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Footer } from '../components/Footer'
 import { Header } from '../components/Header'
 import { img } from '../data/images'
@@ -96,9 +97,9 @@ export default function Driver() {
                   />
                   <span>
                     I agree to Joy Ride&apos;s{' '}
-                    <a href="#" className="text-[#FF00BF] underline underline-offset-2">
+                    <Link to="/terms" className="text-[#FF00BF] underline underline-offset-2">
                       Terms of Service
-                    </a>
+                    </Link>
                   </span>
                 </label>
               </form>
@@ -121,9 +122,9 @@ export default function Driver() {
                 Want your cash fast? Get paid in about an hour or two with Express Pay. Or sign up for
                 a Joy Ride Direct debit card for instant access to earnings after every ride.
               </p>
-              <a href="#" className="link-row font-semibold">
+              <Link to="/earnings" className="link-row font-semibold">
                 Learn how earning with Joy Ride works →
-              </a>
+              </Link>
             </div>
             <img src={img.driverEarn} alt="Driver with car" className="media" />
           </div>
@@ -139,9 +140,9 @@ export default function Driver() {
                 Get to know your city’s hotspots and busy hours and get paid for it. Take advantage of
                 ride challenges and real-time and scheduled bonuses to keep earnings rolling in.
               </p>
-              <a href="#" className="link-row font-semibold">
+              <Link to="/earnings" className="link-row font-semibold">
                 Learn about bonuses →
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -152,13 +153,13 @@ export default function Driver() {
             <h2 className="h-section">Start your engines and your earnings</h2>
             <p className="p-lead mx-auto max-w-[560px]">
               It’s easy to start earning with Joy Ride. Learn everything you need to know with our simple{' '}
-              <a href="#" className="underline">
+              <Link to="/requirements" className="underline">
                 application requirements
-              </a>{' '}
+              </Link>{' '}
               and our{' '}
-              <a href="#" className="underline">
+              <Link to="/insurance" className="underline">
                 insurance guide
-              </a>
+              </Link>
               .
             </p>
             <a href="#top" className="btn mt-8" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
@@ -176,9 +177,9 @@ export default function Driver() {
                 The Joy Rewards program makes every ride more rewarding. Unlock exclusive perks and
                 score rewards for great service on the road.
               </p>
-              <a href="#" className="link-row font-semibold">
+              <Link to="/rewards" className="link-row font-semibold">
                 Learn more →
-              </a>
+              </Link>
             </div>
             <img src={img.driverRewards} alt="Joy Rewards" className="media" />
           </div>

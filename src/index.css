@@ -22,6 +22,8 @@
   --color-muted: #5a4652;
   --color-soft: #f3f3f1;
   --color-line: rgba(54, 34, 1, 0.16);
+  --color-lime: #c8e66b;
+  --color-ok: #12805c;
   --font-display: 'Plus Jakarta Sans', RebelSansDisplay, sans-serif;
   --font-body: 'Plus Jakarta Sans', RebelSansText, sans-serif;
 }
@@ -252,6 +254,15 @@
     line-height: 26px;
     font-weight: 400;
     color: #1d0c17;
+  }
+
+  .eyebrow {
+    margin: 0 0 12px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #820076;
   }
 
   .module {

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Footer } from '../components/Footer'
 import { Header } from '../components/Header'
 
@@ -68,12 +69,12 @@ export default function BusinessEbooks() {
                     {item.title}
                   </h2>
                   <p className="mt-2 text-[15px] leading-6 text-muted">{item.body}</p>
-                  <a
-                    href="#"
+                  <Link
+                    to="/business/contact"
                     className="mt-3 inline-block text-[15px] font-medium text-[#FF00BF] underline underline-offset-2"
                   >
-                    Read more
-                  </a>
+                    Download guide
+                  </Link>
                 </article>
               ))}
             </div>
