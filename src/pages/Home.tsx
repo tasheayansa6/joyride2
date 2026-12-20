@@ -305,17 +305,17 @@ export default function Home() {
 
         <section id="download" className="module bg-soft">
           <div className="module-inner">
-            <div className="max-w-[640px] text-left sm:text-center sm:mx-auto">
-              <h2 className="h-section">Two apps. One Joy Ride.</h2>
+            <div className="max-w-[720px] text-left sm:text-center sm:mx-auto">
+              <h2 className="h-section">Two mobile apps + admin web</h2>
               <p className="p-lead sm:mx-auto">
-                Passengers request rides. Drivers go online and earn. Download the app that matches
-                your role — they are separate products, like Bolt and Bolt Driver.
+                Passenger and Driver are separate mobile apps. Operations runs on Admin web —
+                rides, KYC, payments, and Safety / 112.
               </p>
             </div>
-            <div className="mt-10 grid gap-8 sm:grid-cols-2">
+            <div className="mt-10 grid gap-8 lg:grid-cols-3">
               <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
                 <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
-                  Passenger
+                  1 · Passenger app
                 </p>
                 <img
                   src={img.qrRider}
@@ -334,7 +334,7 @@ export default function Home() {
               </div>
               <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
                 <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-purple">
-                  Driver
+                  2 · Driver app
                 </p>
                 <img
                   src={img.qrDriver}
@@ -348,6 +348,27 @@ export default function Home() {
                 <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
                   <Link to="/driver" className="btn">
                     Get the driver app
+                  </Link>
+                </div>
+              </div>
+              <div className="rounded-2xl border border-line bg-white px-6 py-8 text-center">
+                <p className="m-0 text-[12px] font-bold uppercase tracking-[0.08em] text-pink">
+                  3 · Admin web
+                </p>
+                <div className="mx-auto mt-4 flex h-36 w-full max-w-[220px] items-center justify-center rounded-xl bg-[#1D0C17] text-left px-4">
+                  <div>
+                    <p className="m-0 text-[14px] font-bold text-white">
+                      joy ride <span className="text-[10px] text-pink">ADMIN</span>
+                    </p>
+                    <p className="mt-2 m-0 text-[11px] text-[#d8c8d2]">Dashboard · Drivers · Safety</p>
+                    <p className="mt-1 m-0 text-[11px] text-[#d8c8d2]">Payments · Cities · Reports</p>
+                  </div>
+                </div>
+                <p className="mt-4 text-[17px] font-semibold">Operations desk</p>
+                <p className="mt-1 text-[14px] text-muted">Desktop dashboard for dispatch &amp; KYC.</p>
+                <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
+                  <Link to="/admin" className="btn">
+                    Open admin
                   </Link>
                 </div>
               </div>
